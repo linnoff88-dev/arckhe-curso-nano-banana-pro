@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **Lia, 34 anos, designer**, usa chat de IA, mas está começando a organizar campanhas. Leitura no celular, com 15 minutos disponíveis. Simulaçêo, nêo teste humano real.
 
-Método: regras de `AGENTS.md` do projeto e `TESTE-HUMANO.md` v6; leitura integral das aulas 4–6, conferência da aula 3 (dependência), inventário de arquivos e HTML montado. Inspecionei com `view_image` 18 capturas em 390 px: `03` a `08` das três aulas, em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/aula-N/`. Nêo testei botões nem geraçêo. As ilustrações sêo identificadas como Codex; nêo as tratei como resultados Nano Banana.
+Método: regras de `AGENTS.md` do projeto e `TESTE-HUMANO.md` v6; leitura integral das aulas 4–6, conferência da aula 3 (dependência), inventário de arquivos e HTML montado. Inspecionei com `view_image` 18 capturas em 390 px: `03` a `08` das três aulas, em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/aula-N/`. Nêo testei botões nem geraçêo. As ilustrações sêo identificadas como Codex; nêo as tratei como resultados Nano Banana.
 
 | Aula | Nota: entendi e consigo usar | Trava principal |
 |---|---:|---|

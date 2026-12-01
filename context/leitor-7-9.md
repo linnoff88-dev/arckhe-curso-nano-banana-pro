@@ -1,6 +1,6 @@
 # Leitor simulado — aulas 7–9
 
-Data: 2026-09-25. Procedimento: TESTE-HUMANO.md v6. Persona: Renato, comerciante de 58 anos, usa WhatsApp e chat básico, nunca programou; lê no celular em intervalo de 15 minutos. Simulaçêo, nêo teste com participante real. Li AGENTS.md, o texto integral das três aulas e examinei capturas de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` de cada aula em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/`.
+Data: 2026-09-25. Procedimento: TESTE-HUMANO.md v6. Persona: Renato, comerciante de 58 anos, usa WhatsApp e chat básico, nunca programou; lê no celular em intervalo de 15 minutos. Simulaçêo, nêo teste com participante real. Li AGENTS.md, o texto integral das três aulas e examinei capturas de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/`.
 
 As figuras do step 3 estêo identificadas como **ilustrações Codex, nêo resultados do Nano Banana**. Esse rótulo é visível e correto. Nêo tratei as cenas ilustrativas como evidência de execuçêo do modelo. Nos trechos observados, texto e controles cabem na largura móvel, com boa legibilidade.
 

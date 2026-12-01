@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Renato, comerciante de 58 anos; usa chat e celular, iniciante em campanhas, sem programaçêo; intervalo de 15 minutos. Aplicaçêo da referência TESTE-HUMANO.md da skill v6. Julgamento independente das aulas anteriores.
 
-Li as três aulas completas e o trecho da prática 5 que produz `pessoa-base`, para verificar o pré-requisito da aula 10. Inspecionei diretamente 21 capturas mobile de 390px em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/`: 01, 03, 04, 05, 06, 07 e 08 das aulas 10, 11 e 12. Nêo gerei imagens, nêo testei o Gemini e nêo alterei conteúdo. As ilustrações sêo Codex, conforme identificaçêo expressa no curso; nêo foram tratadas como resultados do Nano Banana.
+Li as três aulas completas e o trecho da prática 5 que produz `pessoa-base`, para verificar o pré-requisito da aula 10. Inspecionei diretamente 21 capturas mobile de 390px em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/`: 01, 03, 04, 05, 06, 07 e 08 das aulas 10, 11 e 12. Nêo gerei imagens, nêo testei o Gemini e nêo alterei conteúdo. As ilustrações sêo Codex, conforme identificaçêo expressa no curso; nêo foram tratadas como resultados do Nano Banana.
 
 | Aula | Entendi e consigo usar | Principal correçêo |
 |---|---:|---|

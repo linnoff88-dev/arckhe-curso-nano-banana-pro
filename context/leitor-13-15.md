@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **Lia, 34 anos, designer**, usa chat, iniciante em campanhas; celular, intervalo de 15 minutos. Simulaçêo, nêo teste com aluna real.
 
-Li os HTML completos de aulas 13–15, seguindo `AGENTS.md` e `TESTE-HUMANO.md` v6. Inspecionei com `view_image` 18 capturas de 390 px (`03` a `08` de cada aula), em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/aula-N/`. Nêo executei ediçêo, geraçêo nem botões. A indicaçêo de ilustraçêo Codex está explícita: nenhuma imagem foi tratada como resultado Nano Banana.
+Li os HTML completos de aulas 13–15, seguindo `AGENTS.md` e `TESTE-HUMANO.md` v6. Inspecionei com `view_image` 18 capturas de 390 px (`03` a `08` de cada aula), em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/aula-N/`. Nêo executei ediçêo, geraçêo nem botões. A indicaçêo de ilustraçêo Codex está explícita: nenhuma imagem foi tratada como resultado Nano Banana.
 
 | Aula | Entendi e consigo usar | Julgamento |
 |---|---:|---|

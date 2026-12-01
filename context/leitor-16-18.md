@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Procedimento: TESTE-HUMANO.md v6. Persona única deste grupo: Renato, comerciante de 58 anos, celular, uso básico de WhatsApp e chat, sem programaçêo, intervalo de 15 minutos. Isto é uma simulaçêo, nêo um teste cronometrado com pessoa real.
 
-Evidências: texto integral de `aulas/aula-16.html`, `aula-17.html`, `aula-18.html`; capturas de 390px `01`, `03`, `04`, `05`, `06`, `07` e `08` das três aulas, em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/`. Consultei também as referências textuais a storyboard e folha de contato nas aulas 11–12. Atribuiçêo Codex explícita nos steps 3; nêo há apresentaçêo dessas imagens como execuçêo Nano Banana. Sem corte horizontal evidente nos trechos observados; controles e texto legíveis.
+Evidências: texto integral de `aulas/aula-16.html`, `aula-17.html`, `aula-18.html`; capturas de 390px `01`, `03`, `04`, `05`, `06`, `07` e `08` das três aulas, em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/`. Consultei também as referências textuais a storyboard e folha de contato nas aulas 11–12. Atribuiçêo Codex explícita nos steps 3; nêo há apresentaçêo dessas imagens como execuçêo Nano Banana. Sem corte horizontal evidente nos trechos observados; controles e texto legíveis.
 
 ## Aula 16 — Faça o inventário da campanha — 9,2/10
 

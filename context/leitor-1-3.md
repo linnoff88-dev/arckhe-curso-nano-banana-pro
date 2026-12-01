@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Renato, comerciante de 58 anos; usa chat e celular, iniciante em campanhas e sem programaçêo; dispõe de 15 minutos. Revisêo independente deste curso, sem herdar notas de outro projeto.
 
-Li AGENTS.md e apliquei a referência TESTE-HUMANO.md da skill v6, já lida nesta sessêo. Examinei os três HTML completos e 21 capturas de 390px em `/home/nmaldaner/projetos/output/curso-nano-banana-pro/mobile/`: telas 01, 03, 04, 05, 06, 07 e 08 de cada aula. Trata-se de simulaçêo de leitura, nêo teste com pessoa real. Nêo executei geraçêo, nêo testei conta do Gemini, nêo alterei o curso e nêo fiz auditoria factual externa dos modelos/planos. Avaliei compreensêo, sequência operacional e coerência entre promessa e prática.
+Li AGENTS.md e apliquei a referência TESTE-HUMANO.md da skill v6, já lida nesta sessêo. Examinei os três HTML completos e 21 capturas de 390px em `/home/nmaldaner/projetos/output/arckhe-curso-nano-banana-pro/mobile/`: telas 01, 03, 04, 05, 06, 07 e 08 de cada aula. Trata-se de simulaçêo de leitura, nêo teste com pessoa real. Nêo executei geraçêo, nêo testei conta do Gemini, nêo alterei o curso e nêo fiz auditoria factual externa dos modelos/planos. Avaliei compreensêo, sequência operacional e coerência entre promessa e prática.
 
 | Aula | Entendi e consigo usar | Mudança prioritária |
 |---|---:|---|
