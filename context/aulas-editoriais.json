@@ -1,294 +1,294 @@
 [
   {
     "titulo": "Identifique o modelo e escreva um pedido simples",
-    "entrega": "registrar o modelo disponêÂ­vel e um pedido de trêÂªs partes",
-    "dor": "Uma opêÂ§êÂ£o chamada Pro pode se referir êÂ  conversa. VocêÂª precisa saber qual recurso gerou sua imagem.",
+    "entrega": "registrar o modelo disponível e um pedido de três partes",
+    "dor": "Uma opção chamada Pro pode se referir à conversa. Você precisa saber qual recurso gerou sua imagem.",
     "antes": "Qualquer imagem criada na conversa Pro veio do Nano Banana Pro.",
-    "depois": "Confira a informaêÂ§êÂ£o da imagem e registre o modelo. Separe objeto, contexto e escolhas de luz no pedido.",
+    "depois": "Confira a informação da imagem e registre o modelo. Separe objeto, contexto e escolhas de luz no pedido.",
     "campos": [
-      "Objeto: garrafa verde fosca, cilêÂ­ndrica, tampa preta",
-      "Contexto: mesa clara de cafêÂ©",
+      "Objeto: garrafa verde fosca, cilíndrica, tampa preta",
+      "Contexto: mesa clara de café",
       "Luz e formato: janela suave; quadrado; produto inteiro"
     ],
     "passos": [
-      "Abra gemini.google.com e procure Criar imagem. Nas Notas, registre o modelo explicitamente informado para imagens. Se sêÂ³ vir Pro da conversa, escreva modelo da imagem nêÂ£o confirmado.",
+      "Abra gemini.google.com e procure Criar imagem. Nas Notas, registre o modelo explicitamente informado para imagens. Se só vir Pro da conversa, escreva modelo da imagem não confirmado.",
       "Copie a ficha e escreva uma linha para objeto, outra para contexto e outra para luz e formato.",
-      "Leia o pedido e destaque corpo cilêÂ­ndrico, verde fosco e tampa preta. NêÂ£o gere ainda: esta prêÂ¡tica termina com o registro."
+      "Leia o pedido e destaque corpo cilíndrico, verde fosco e tampa preta. Não gere ainda: esta prática termina com o registro."
     ],
-    "molde": "Ferramenta e modelo observado: <nome de imagem ou modelo da imagem nêÂ£o confirmado>.\nObjeto: garrafa verde fosca, corpo cilêÂ­ndrico, tampa preta.\nContexto: mesa clara de cafêÂ©.\nLuz: janela suave. Formato: quadrado, produto inteiro, sem texto.",
-    "pronto": "o modelo ou a ausêÂªncia dele estêÂ¡ registrado e o pedido tem trêÂªs partes",
-    "confira": "O nome da conversa nêÂ£o substitui a informaêÂ§êÂ£o da imagem.",
-    "calma": "NêÂ£o encontrou Pro? Registre a ausêÂªncia e prepare o pedido. VocêÂª nêÂ£o precisa contratar um plano para concluir esta ficha.",
-    "q": "A conversa estêÂ¡ em Pro, mas a imagem informa Nano Banana 2. O que registrar?",
+    "molde": "Ferramenta e modelo observado: <nome de imagem ou modelo da imagem não confirmado>.\nObjeto: garrafa verde fosca, corpo cilíndrico, tampa preta.\nContexto: mesa clara de café.\nLuz: janela suave. Formato: quadrado, produto inteiro, sem texto.",
+    "pronto": "o modelo ou a ausência dele está registrado e o pedido tem três partes",
+    "confira": "O nome da conversa não substitui a informação da imagem.",
+    "calma": "Não encontrou Pro? Registre a ausência e prepare o pedido. Você não precisa contratar um plano para concluir esta ficha.",
+    "q": "A conversa está em Pro, mas a imagem informa Nano Banana 2. O que registrar?",
     "opcoes": [
-      "Nano Banana Pro por suposiêÂ§êÂ£o",
+      "Nano Banana Pro por suposição",
       "Nano Banana 2",
-      "Qualquer nome disponêÂ­vel"
+      "Qualquer nome disponível"
     ],
     "correta": 1,
-    "observacao": "Produto, computador e ficha sêÂ£o coisas distintas. Identifique o modelo no serviêÂ§o antes de nomear uma geraêÂ§êÂ£o.",
+    "observacao": "Produto, computador e ficha são coisas distintas. Identifique o modelo no serviço antes de nomear uma geração.",
     "tarefa": "Identifique o modelo e escreva um pedido simples",
     "resumo": [
-      "Objeto: garrafa verde fosca, cilêÂ­ndrica, tampa preta",
-      "Contexto: mesa clara de cafêÂ©",
-      "O nome da conversa nêÂ£o substitui a informaêÂ§êÂ£o da imagem."
+      "Objeto: garrafa verde fosca, cilíndrica, tampa preta",
+      "Contexto: mesa clara de café",
+      "O nome da conversa não substitui a informação da imagem."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Confira a informaêÂ§êÂ£o da imagem e registre o modelo. Separe objeto, contexto e escolhas de luz no pedido.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Confira a informação da imagem e registre o modelo. Separe objeto, contexto e escolhas de luz no pedido.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Luz e formato: janela suave; quadrado; produto inteiro",
     "cartoes": [
       [
-        "A conversa estêÂ¡ em Pro, mas a imagem informa Nano Banana 2. O que registrar?",
+        "A conversa está em Pro, mas a imagem informa Nano Banana 2. O que registrar?",
         "Nano Banana 2"
       ],
       [
         "Uma conversa chamada Pro comprova qual gerador criou a imagem?",
-        "NêÂ£o. êâ° preciso conferir o modelo informado para aquela imagem."
+        "Não. É preciso conferir o modelo informado para aquela imagem."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "o modelo ou a ausêÂªncia dele estêÂ¡ registrado e o pedido tem trêÂªs partes"
+        "Que evidência mostraria que você terminou esta prática?",
+        "o modelo ou a ausência dele está registrado e o pedido tem três partes"
       ]
     ]
   },
   {
-    "titulo": "Defina a campanha e o papel das referêÂªncias",
-    "entrega": "preparar uma ficha de campanha com referêÂªncias separadas",
-    "dor": "Uma campanha precisa permanecer reconhecêÂ­vel. Fotografias sem funêÂ§êÂ£o podem trazer objetos e cores que nêÂ£o pertencem êÂ  marca.",
-    "antes": "Copie tudo destas cinco imagens e faêÂ§a uma campanha bonita.",
-    "depois": "A foto A define a garrafa; B orienta apenas o ambiente. Verde, creme e ocre formam a paleta. A ideia êÂ© uma pausa cotidiana.",
+    "titulo": "Defina a campanha e o papel das referências",
+    "entrega": "preparar uma ficha de campanha com referências separadas",
+    "dor": "Uma campanha precisa permanecer reconhecível. Fotografias sem função podem trazer objetos e cores que não pertencem à marca.",
+    "antes": "Copie tudo destas cinco imagens e faça uma campanha bonita.",
+    "depois": "A foto A define a garrafa; B orienta apenas o ambiente. Verde, creme e ocre formam a paleta. A ideia é uma pausa cotidiana.",
     "campos": [
       "Campanha: Brisa, uma pausa cotidiana",
-      "Produto fixo: verde fosco, corpo cilêÂ­ndrico e tampa preta",
-      "ReferêÂªncia de ambiente: apenas cafêÂ© e luz; nêÂ£o copiar objetos"
+      "Produto fixo: verde fosco, corpo cilíndrico e tampa preta",
+      "Referência de ambiente: apenas café e luz; não copiar objetos"
     ],
     "passos": [
-      "Nas Notas, escreva pêÂºblico, ideia central e as trêÂªs caracterêÂ­sticas da garrafa. Pode usar Brisa ou um produto prêÂ³prio.",
-      "Separe uma foto prêÂ³pria do produto e uma foto autorizada de ambiente. Sem fotos, registre o que vocêÂª precisarêÂ¡ fotografar.",
-      "Preencha o papel de cada referêÂªncia. Marque como pendente qualquer arquivo que ainda nêÂ£o existe."
+      "Nas Notas, escreva público, ideia central e as três características da garrafa. Pode usar Brisa ou um produto próprio.",
+      "Separe uma foto própria do produto e uma foto autorizada de ambiente. Sem fotos, registre o que você precisará fotografar.",
+      "Preencha o papel de cada referência. Marque como pendente qualquer arquivo que ainda não existe."
     ],
-    "molde": "Marca: Brisa (exercêÂ­cio fictêÂ­cio).\nPêÂºblico: pessoas em pausa no trabalho.\nIdeia: uma pausa cotidiana.\nProduto: verde fosco, cilêÂ­ndrico, tampa preta.\nA: <arquivo ou foto pendente> ê¢â â produto.\nB: <arquivo ou foto pendente> ê¢â â ambiente e luz.",
-    "pronto": "a ideia, as caracterêÂ­sticas fixas e as referêÂªncias estêÂ£o declaradas",
-    "confira": "Uma referêÂªncia de cafêÂ© nêÂ£o pode substituir a garrafa.",
-    "calma": "NêÂ£o tem as fotos agora? Escreva produto a fotografar e ambiente a escolher. O plano deve mostrar o que falta.",
-    "q": "A foto do cafêÂ© contêÂ©m outra garrafa. Qual orientaêÂ§êÂ£o evita mistura?",
+    "molde": "Marca: Brisa (exercício fictício).\nPúblico: pessoas em pausa no trabalho.\nIdeia: uma pausa cotidiana.\nProduto: verde fosco, cilíndrico, tampa preta.\nA: <arquivo ou foto pendente> → produto.\nB: <arquivo ou foto pendente> → ambiente e luz.",
+    "pronto": "a ideia, as características fixas e as referências estão declaradas",
+    "confira": "Uma referência de café não pode substituir a garrafa.",
+    "calma": "Não tem as fotos agora? Escreva produto a fotografar e ambiente a escolher. O plano deve mostrar o que falta.",
+    "q": "A foto do café contém outra garrafa. Qual orientação evita mistura?",
     "opcoes": [
       "Copiar todos os objetos da foto",
-      "Usar sêÂ³ ambiente e luz",
+      "Usar só ambiente e luz",
       "Misturar as duas garrafas"
     ],
     "correta": 1,
     "observacao": "Fotos e amostras separadas ajudam a distinguir objeto, paleta e ambiente.",
-    "tarefa": "Defina a campanha e o papel das referêÂªncias",
+    "tarefa": "Defina a campanha e o papel das referências",
     "resumo": [
       "Campanha: Brisa, uma pausa cotidiana",
-      "Produto fixo: verde fosco, corpo cilêÂ­ndrico e tampa preta",
-      "Uma referêÂªncia de cafêÂ© nêÂ£o pode substituir a garrafa."
+      "Produto fixo: verde fosco, corpo cilíndrico e tampa preta",
+      "Uma referência de café não pode substituir a garrafa."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. A foto A define a garrafa; B orienta apenas o ambiente. Verde, creme e ocre formam a paleta. A ideia êÂ© uma pausa cotidiana.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: ReferêÂªncia de ambiente: apenas cafêÂ© e luz; nêÂ£o copiar objetos",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. A foto A define a garrafa; B orienta apenas o ambiente. Verde, creme e ocre formam a paleta. A ideia é uma pausa cotidiana.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Referência de ambiente: apenas café e luz; não copiar objetos",
     "cartoes": [
       [
-        "A foto do cafêÂ© contêÂ©m outra garrafa. Qual orientaêÂ§êÂ£o evita mistura?",
-        "Usar sêÂ³ ambiente e luz"
+        "A foto do café contém outra garrafa. Qual orientação evita mistura?",
+        "Usar só ambiente e luz"
       ],
       [
-        "Por que atribuir uma funêÂ§êÂ£o a cada foto anexada?",
-        "Para evitar que uma referêÂªncia de ambiente troque o produto."
+        "Por que atribuir uma função a cada foto anexada?",
+        "Para evitar que uma referência de ambiente troque o produto."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "a ideia, as caracterêÂ­sticas fixas e as referêÂªncias estêÂ£o declaradas"
+        "Que evidência mostraria que você terminou esta prática?",
+        "a ideia, as características fixas e as referências estão declaradas"
       ]
     ]
   },
   {
-    "titulo": "FaêÂ§a um teste pequeno antes da campanha",
-    "entrega": "gerar uma imagem-base e comparar uma ediêÂ§êÂ£o simples",
-    "dor": "Descobrir uma falha no inêÂ­cio custa menos trabalho. A primeira rodada testa se o produto permanece depois de uma mudanêÂ§a.",
-    "antes": "Gere vinte variaêÂ§êÂµes e escolha depois.",
+    "titulo": "Faça um teste pequeno antes da campanha",
+    "entrega": "gerar uma imagem-base e comparar uma edição simples",
+    "dor": "Descobrir uma falha no início custa menos trabalho. A primeira rodada testa se o produto permanece depois de uma mudança.",
+    "antes": "Gere vinte variações e escolha depois.",
     "depois": "Gere uma garrafa inteira; altere apenas o fundo da escolhida. Compare corpo, tampa e cor antes de continuar.",
     "campos": [
       "Tentativa 1: produto simples em fundo creme",
-      "EdiêÂ§êÂ£o 1: trocar somente o fundo por cinza claro",
-      "Limite: uma geraêÂ§êÂ£o e uma ediêÂ§êÂ£o nesta prêÂ¡tica"
+      "Edição 1: trocar somente o fundo por cinza claro",
+      "Limite: uma geração e uma edição nesta prática"
     ],
     "passos": [
-      "No Gemini, escolha Criar imagem e cole somente o pedido copiêÂ¡vel abaixo. Execute se houver acesso. Salve a imagem pelo botêÂ£o de baixar e anote o modelo informado.",
-      "Na mesma conversa, envie: Preserve a garrafa e troque somente o fundo creme por cinza claro. NêÂ£o mude de modelo nesta comparaêÂ§êÂ£o. Salve a segunda imagem.",
-      "Compare corpo, tampa e cor nas duas. Nas Notas, registre o modelo e uma diferenêÂ§a. Se o produto mudou, nêÂ£o aprove a ediêÂ§êÂ£o: guarde a base e anote o desvio."
+      "No Gemini, escolha Criar imagem e cole somente o pedido copiável abaixo. Execute se houver acesso. Salve a imagem pelo botão de baixar e anote o modelo informado.",
+      "Na mesma conversa, envie: Preserve a garrafa e troque somente o fundo creme por cinza claro. Não mude de modelo nesta comparação. Salve a segunda imagem.",
+      "Compare corpo, tampa e cor nas duas. Nas Notas, registre o modelo e uma diferença. Se o produto mudou, não aprove a edição: guarde a base e anote o desvio."
     ],
-    "molde": "Crie uma imagem frontal de uma garrafa verde fosca, corpo cilêÂ­ndrico e tampa preta. Mostre o produto inteiro, sobre fundo creme, com luz suave. Formato quadrado. Sem texto.",
-    "pronto": "duas imagens foram salvas e uma diferenêÂ§a foi registrada",
-    "confira": "Um resultado bom nêÂ£o garante que toda ediêÂ§êÂ£o preservarêÂ¡ o produto.",
-    "calma": "Sem acesso ou saldo? Guarde o pedido e deixe esta prêÂ¡tica pendente. NêÂ£o marque uma geraêÂ§êÂ£o que vocêÂª nêÂ£o realizou.",
-    "q": "A ediêÂ§êÂ£o mudou o fundo e a tampa. Qual decisêÂ£o ajuda?",
+    "molde": "Crie uma imagem frontal de uma garrafa verde fosca, corpo cilíndrico e tampa preta. Mostre o produto inteiro, sobre fundo creme, com luz suave. Formato quadrado. Sem texto.",
+    "pronto": "duas imagens foram salvas e uma diferença foi registrada",
+    "confira": "Um resultado bom não garante que toda edição preservará o produto.",
+    "calma": "Sem acesso ou saldo? Guarde o pedido e deixe esta prática pendente. Não marque uma geração que você não realizou.",
+    "q": "A edição mudou o fundo e a tampa. Qual decisão ajuda?",
     "opcoes": [
       "Aprovar porque o fundo melhorou",
       "Guardar a base",
       "Gerar vinte novas campanhas"
     ],
     "correta": 1,
-    "observacao": "A segunda impressêÂ£o limpa o fundo. Ao comparar de verdade, examine tambêÂ©m o produto, nêÂ£o apenas a êÂ¡rea editada.",
-    "tarefa": "FaêÂ§a um teste pequeno antes da campanha",
+    "observacao": "A segunda impressão limpa o fundo. Ao comparar de verdade, examine também o produto, não apenas a área editada.",
+    "tarefa": "Faça um teste pequeno antes da campanha",
     "resumo": [
       "Tentativa 1: produto simples em fundo creme",
-      "EdiêÂ§êÂ£o 1: trocar somente o fundo por cinza claro",
-      "Um resultado bom nêÂ£o garante que toda ediêÂ§êÂ£o preservarêÂ¡ o produto."
+      "Edição 1: trocar somente o fundo por cinza claro",
+      "Um resultado bom não garante que toda edição preservará o produto."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Gere uma garrafa inteira; altere apenas o fundo da escolhida. Compare corpo, tampa e cor antes de continuar.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Limite: uma geraêÂ§êÂ£o e uma ediêÂ§êÂ£o nesta prêÂ¡tica",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Gere uma garrafa inteira; altere apenas o fundo da escolhida. Compare corpo, tampa e cor antes de continuar.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Limite: uma geração e uma edição nesta prática",
     "cartoes": [
       [
-        "A ediêÂ§êÂ£o mudou o fundo e a tampa. Qual decisêÂ£o ajuda?",
-        "Guardar a base e registrar que a ediêÂ§êÂ£o mudou a tampa."
+        "A edição mudou o fundo e a tampa. Qual decisão ajuda?",
+        "Guardar a base e registrar que a edição mudou a tampa."
       ],
       [
-        "O que registrar quando a ediêÂ§êÂ£o muda uma tampa que deveria permanecer?",
-        "NêÂ£o aprovar a ediêÂ§êÂ£o, preservar a base e anotar o desvio."
+        "O que registrar quando a edição muda uma tampa que deveria permanecer?",
+        "Não aprovar a edição, preservar a base e anotar o desvio."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "duas imagens foram salvas e uma diferenêÂ§a foi registrada"
+        "Que evidência mostraria que você terminou esta prática?",
+        "duas imagens foram salvas e uma diferença foi registrada"
       ]
     ]
   },
   {
-    "titulo": "Produza trêÂªs vistas do produto",
-    "entrega": "completar trêÂªs vistas com uma referêÂªncia comum",
-    "dor": "Uma peêÂ§a bonita pode mostrar um produto diferente. Uma ficha transforma a aparêÂªncia em critêÂ©rios observêÂ¡veis.",
-    "antes": "Uma garrafa de luxo em qualquer êÂ¢ngulo.",
-    "depois": "Frente para proporêÂ§êÂ£o, trêÂªs quartos para volume e detalhe da tampa. Nas trêÂªs, manter verde fosco, corpo cilêÂ­ndrico e tampa preta.",
+    "titulo": "Produza três vistas do produto",
+    "entrega": "completar três vistas com uma referência comum",
+    "dor": "Uma peça bonita pode mostrar um produto diferente. Uma ficha transforma a aparência em critérios observáveis.",
+    "antes": "Uma garrafa de luxo em qualquer ângulo.",
+    "depois": "Frente para proporção, três quartos para volume e detalhe da tampa. Nas três, manter verde fosco, corpo cilíndrico e tampa preta.",
     "campos": [
-      "Frente: produto inteiro e proporêÂ§êÂ£o do corpo",
-      "TrêÂªs quartos: volume do corpo e da tampa",
+      "Frente: produto inteiro e proporção do corpo",
+      "Três quartos: volume do corpo e da tampa",
       "Detalhe: acabamento e encaixe da tampa"
     ],
     "passos": [
-      "Abra a imagem-base da aula 3. Confira se mostra o produto inteiro de frente. Se nêÂ£o, peêÂ§a essa vista primeiro. Sem geraêÂ§êÂ£o, fotografe um objeto prêÂ³prio de frente.",
-      "Envie a base ao chat, cole o molde e salve a vista em trêÂªs quartos. Reenvie a base. PeêÂ§a: Mostre apenas um detalhe da tampa e do encaixe; preserve a aparêÂªncia da referêÂªncia.",
-      "Salve as trêÂªs vistas com nomes frente, volume e detalhe. Compare com seu prêÂ³prio produto. Nas Notas, registre forma, cor e tampa como atende ou revisar."
+      "Abra a imagem-base da aula 3. Confira se mostra o produto inteiro de frente. Se não, peça essa vista primeiro. Sem geração, fotografe um objeto próprio de frente.",
+      "Envie a base ao chat, cole o molde e salve a vista em três quartos. Reenvie a base. Peça: Mostre apenas um detalhe da tampa e do encaixe; preserve a aparência da referência.",
+      "Salve as três vistas com nomes frente, volume e detalhe. Compare com seu próprio produto. Nas Notas, registre forma, cor e tampa como atende ou revisar."
     ],
-    "molde": "Use a imagem anexada como referêÂªncia. Preserve corpo, cor, acabamento e tampa exatamente como aparecem nela. Mostre a frente e parte de um lado do produto, inteiro. Fundo creme e luz suave. Sem texto.",
-    "pronto": "hêÂ¡ frente, trêÂªs quartos e detalhe salvos e conferidos",
-    "confira": "Um detalhe nêÂ£o substitui a imagem do produto inteiro.",
-    "calma": "Sem acesso a geraêÂ§êÂ£o? FaêÂ§a trêÂªs fotos de um objeto prêÂ³prio nos enquadramentos descritos. Registre que sêÂ£o fotografias; nêÂ£o atribua ao modelo.",
-    "q": "VocêÂª precisa mostrar o encaixe da tampa. Qual vista ajuda?",
+    "molde": "Use a imagem anexada como referência. Preserve corpo, cor, acabamento e tampa exatamente como aparecem nela. Mostre a frente e parte de um lado do produto, inteiro. Fundo creme e luz suave. Sem texto.",
+    "pronto": "há frente, três quartos e detalhe salvos e conferidos",
+    "confira": "Um detalhe não substitui a imagem do produto inteiro.",
+    "calma": "Sem acesso a geração? Faça três fotos de um objeto próprio nos enquadramentos descritos. Registre que são fotografias; não atribua ao modelo.",
+    "q": "Você precisa mostrar o encaixe da tampa. Qual vista ajuda?",
     "opcoes": [
       "Detalhe da tampa",
       "Paisagem ampla com produto pequeno",
       "Produto escondido numa bolsa"
     ],
     "correta": 0,
-    "observacao": "As trêÂªs fotos ilustradas mudam o enquadramento. Corpo e tampa devem continuar reconhecêÂ­veis.",
-    "tarefa": "Produza trêÂªs vistas do produto",
+    "observacao": "As três fotos ilustradas mudam o enquadramento. Corpo e tampa devem continuar reconhecíveis.",
+    "tarefa": "Produza três vistas do produto",
     "resumo": [
       "Frente mostra o produto inteiro.",
-      "TrêÂªs quartos revela volume; detalhe mostra uma parte.",
-      "Compare as trêÂªs vistas com a mesma referêÂªncia."
+      "Três quartos revela volume; detalhe mostra uma parte.",
+      "Compare as três vistas com a mesma referência."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Frente para proporêÂ§êÂ£o, trêÂªs quartos para volume e detalhe da tampa. Nas trêÂªs, manter verde fosco, corpo cilêÂ­ndrico e tampa preta.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Frente para proporção, três quartos para volume e detalhe da tampa. Nas três, manter verde fosco, corpo cilíndrico e tampa preta.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Detalhe: acabamento e encaixe da tampa",
     "cartoes": [
       [
-        "VocêÂª precisa mostrar o encaixe da tampa. Qual vista ajuda?",
+        "Você precisa mostrar o encaixe da tampa. Qual vista ajuda?",
         "Detalhe da tampa"
       ],
       [
-        "TrêÂªs nomes de arquivo garantem trêÂªs vistas diferentes?",
-        "NêÂ£o. As imagens precisam mostrar funêÂ§êÂµes e enquadramentos distintos."
+        "Três nomes de arquivo garantem três vistas diferentes?",
+        "Não. As imagens precisam mostrar funções e enquadramentos distintos."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "hêÂ¡ frente, trêÂªs quartos e detalhe salvos e conferidos"
+        "Que evidência mostraria que você terminou esta prática?",
+        "há frente, três quartos e detalhe salvos e conferidos"
       ]
     ]
   },
   {
     "titulo": "Crie uma personagem com o produto",
-    "entrega": "gerar uma cena com personagem fictêÂ­cia e revisar o contato",
-    "dor": "Uma pessoa na cena acrescenta escala e aêÂ§êÂ£o. TambêÂ©m cria novos pontos de erro: mêÂ£o, apoio e contato com a garrafa.",
+    "entrega": "gerar uma cena com personagem fictícia e revisar o contato",
+    "dor": "Uma pessoa na cena acrescenta escala e ação. Também cria novos pontos de erro: mão, apoio e contato com a garrafa.",
     "antes": "Uma pessoa bonita segura o produto de qualquer jeito.",
-    "depois": "Mulher fictêÂ­cia adulta, cabelo cacheado curto e blusa ocre. MêÂ£o envolve o corpo da garrafa; tampa e dedos ficam visêÂ­veis.",
+    "depois": "Mulher fictícia adulta, cabelo cacheado curto e blusa ocre. Mão envolve o corpo da garrafa; tampa e dedos ficam visíveis.",
     "campos": [
-      "Identidade: adulta fictêÂ­cia, cabelo cacheado curto, blusa ocre",
-      "AêÂ§êÂ£o: mêÂ£o envolve o corpo da garrafa",
+      "Identidade: adulta fictícia, cabelo cacheado curto, blusa ocre",
+      "Ação: mão envolve o corpo da garrafa",
       "Conferir: dedos, escala e contato"
     ],
     "passos": [
-      "Abra o chat de imagem e envie a foto de produto salva na aula 3. Sem ela, use uma foto prêÂ³pria de garrafa inteira.",
-      "Cole o molde e gere uma cena com personagem fictêÂ­cia. Salve pelo botêÂ£o de baixar da imagem e anote o modelo informado.",
-      "Na imagem salva, observe mêÂ£os, escala e contato. Nas Notas, marque atende, revisar ou nêÂ£o êÂ© possêÂ­vel avaliar. Guarde como pessoa-base somente se aprovada."
+      "Abra o chat de imagem e envie a foto de produto salva na aula 3. Sem ela, use uma foto própria de garrafa inteira.",
+      "Cole o molde e gere uma cena com personagem fictícia. Salve pelo botão de baixar da imagem e anote o modelo informado.",
+      "Na imagem salva, observe mãos, escala e contato. Nas Notas, marque atende, revisar ou não é possível avaliar. Guarde como pessoa-base somente se aprovada."
     ],
-    "molde": "Crie uma cena com mulher fictêÂ­cia adulta, cabelo cacheado curto, blusa ocre, sentada num cafêÂ©. Ela segura naturalmente o corpo da garrafa da referêÂªncia. Preserve forma, cor, acabamento e tampa da referêÂªncia. Mostre mêÂ£o, produto inteiro e contato plausêÂ­vel. Luz suave, sem texto.\nAvaliaêÂ§êÂ£o: mêÂ£os <decisêÂ£o>; escala <decisêÂ£o>; contato <decisêÂ£o>.\nArquivo: pessoa-base ou pessoa-revisar.",
-    "pronto": "uma cena foi salva e mêÂ£os, escala e contato foram avaliados",
-    "confira": "MêÂ£o prêÂ³xima nêÂ£o significa contato plausêÂ­vel.",
-    "calma": "Sem acesso êÂ  geraêÂ§êÂ£o, deixe esta prêÂ¡tica pendente. Se a mêÂ£o falhar, peêÂ§a uma aêÂ§êÂ£o mais simples: garrafa apoiada na mesa, mêÂ£o ao lado.",
-    "q": "A mêÂ£o atravessa o corpo da garrafa. O que revisar?",
+    "molde": "Crie uma cena com mulher fictícia adulta, cabelo cacheado curto, blusa ocre, sentada num café. Ela segura naturalmente o corpo da garrafa da referência. Preserve forma, cor, acabamento e tampa da referência. Mostre mão, produto inteiro e contato plausível. Luz suave, sem texto.\nAvaliação: mãos <decisão>; escala <decisão>; contato <decisão>.\nArquivo: pessoa-base ou pessoa-revisar.",
+    "pronto": "uma cena foi salva e mãos, escala e contato foram avaliados",
+    "confira": "Mão próxima não significa contato plausível.",
+    "calma": "Sem acesso à geração, deixe esta prática pendente. Se a mão falhar, peça uma ação mais simples: garrafa apoiada na mesa, mão ao lado.",
+    "q": "A mão atravessa o corpo da garrafa. O que revisar?",
     "opcoes": [
       "A cor de toda a campanha",
-      "Contato da mêÂ£o",
-      "O nome da personagem fictêÂ­cia"
+      "Contato da mão",
+      "O nome da personagem fictícia"
     ],
     "correta": 1,
-    "observacao": "Observe onde os dedos tocam o produto. A posiêÂ§êÂ£o da tampa ajuda a entender a orientaêÂ§êÂ£o da garrafa.",
+    "observacao": "Observe onde os dedos tocam o produto. A posição da tampa ajuda a entender a orientação da garrafa.",
     "tarefa": "Crie uma personagem com o produto",
     "resumo": [
-      "Use uma personagem fictêÂ­cia com identidade descrita.",
-      "MêÂ£os, escala e contato precisam de conferêÂªncia.",
-      "Salve a referêÂªncia aprovada antes de variar."
+      "Use uma personagem fictícia com identidade descrita.",
+      "Mãos, escala e contato precisam de conferência.",
+      "Salve a referência aprovada antes de variar."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Mulher fictêÂ­cia adulta, cabelo cacheado curto e blusa ocre. MêÂ£o envolve o corpo da garrafa; tampa e dedos ficam visêÂ­veis.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Mulher fictícia adulta, cabelo cacheado curto e blusa ocre. Mão envolve o corpo da garrafa; tampa e dedos ficam visíveis.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Conferir: dedos, escala e contato",
     "cartoes": [
       [
-        "A mêÂ£o atravessa o corpo da garrafa. O que revisar?",
-        "Contato da mêÂ£o"
+        "A mão atravessa o corpo da garrafa. O que revisar?",
+        "Contato da mão"
       ],
       [
-        "A mêÂ£o estêÂ¡ perto do produto. Isso basta para aprovar a interaêÂ§êÂ£o?",
-        "NêÂ£o. Confira contato, escala e anatomia visêÂ­vel."
+        "A mão está perto do produto. Isso basta para aprovar a interação?",
+        "Não. Confira contato, escala e anatomia visível."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "uma cena foi salva e mêÂ£os, escala e contato foram avaliados"
+        "Que evidência mostraria que você terminou esta prática?",
+        "uma cena foi salva e mãos, escala e contato foram avaliados"
       ]
     ]
   },
   {
-    "titulo": "Aprove uma base antes de variar a cêÂ¢mera",
-    "entrega": "decidir se uma imagem pode orientar as prêÂ³ximas peêÂ§as",
+    "titulo": "Aprove uma base antes de variar a câmera",
+    "entrega": "decidir se uma imagem pode orientar as próximas peças",
     "dor": "Uma base com defeito espalha o problema pela campanha. Aprovar primeiro evita repetir uma forma errada.",
-    "antes": "A imagem tem luz bonita; pode orientar a sêÂ©rie mesmo com tampa errada.",
-    "depois": "Aprovar somente se corpo, tampa e cor atendem êÂ  ficha. Depois variar o ponto de vista preservando o produto.",
+    "antes": "A imagem tem luz bonita; pode orientar a série mesmo com tampa errada.",
+    "depois": "Aprovar somente se corpo, tampa e cor atendem à ficha. Depois variar o ponto de vista preservando o produto.",
     "campos": [
-      "ObrigatêÂ³rio: corpo cilêÂ­ndrico, verde fosco e tampa preta",
-      "VariaêÂ§êÂ£o permitida: distêÂ¢ncia e altura da cêÂ¢mera",
+      "Obrigatório: corpo cilíndrico, verde fosco e tampa preta",
+      "Variação permitida: distância e altura da câmera",
       "Estado: aprovada, revisar ou pendente"
     ],
     "passos": [
-      "Abra a imagem-base salva na aula 3. Se pulou, use uma foto prêÂ³pria de objeto inteiro.",
-      "Compare com seu objeto real ou foto de referêÂªncia. Adapte os critêÂ©rios: use a cor, a forma e as partes desse objeto. Nas Notas, marque cada item e uma evidêÂªncia.",
-      "DêÂª um estado êÂ  base. Se aprovada, descreva uma vista nova; se nêÂ£o, escreva uma correêÂ§êÂ£o antes de variar."
+      "Abra a imagem-base salva na aula 3. Se pulou, use uma foto própria de objeto inteiro.",
+      "Compare com seu objeto real ou foto de referência. Adapte os critérios: use a cor, a forma e as partes desse objeto. Nas Notas, marque cada item e uma evidência.",
+      "Dê um estado à base. Se aprovada, descreva uma vista nova; se não, escreva uma correção antes de variar."
     ],
-    "molde": "Base observada: <arquivo>.\nCorpo: <atende/revisar>. Cor: <atende/revisar>. Tampa: <atende/revisar>.\nEvidêÂªncia: <o que vi>.\nDecisêÂ£o: <aprovar, corrigir ou aguardar>.\nPrêÂ³xima vista ou correêÂ§êÂ£o: <uma mudanêÂ§a>.",
-    "pronto": "a base tem uma decisêÂ£o e uma evidêÂªncia",
-    "confira": "Nome de lente nêÂ£o garante uma cêÂ¢mera fisicamente correta.",
-    "calma": "NêÂ£o sabe usar nêÂºmeros de lente? Descreva o efeito: produto inteiro, fundo discreto e pouco achatamento.",
+    "molde": "Base observada: <arquivo>.\nCorpo: <atende/revisar>. Cor: <atende/revisar>. Tampa: <atende/revisar>.\nEvidência: <o que vi>.\nDecisão: <aprovar, corrigir ou aguardar>.\nPróxima vista ou correção: <uma mudança>.",
+    "pronto": "a base tem uma decisão e uma evidência",
+    "confira": "Nome de lente não garante uma câmera fisicamente correta.",
+    "calma": "Não sabe usar números de lente? Descreva o efeito: produto inteiro, fundo discreto e pouco achatamento.",
     "q": "O produto mudou, mas a luz ficou melhor. O que fazer primeiro?",
     "opcoes": [
-      "Produzir mais seis variaêÂ§êÂµes",
+      "Produzir mais seis variações",
       "Corrigir a identidade",
-      "Aprovar sêÂ³ pela iluminaêÂ§êÂ£o"
+      "Aprovar só pela iluminação"
     ],
     "correta": 1,
-    "observacao": "O objeto ao lado da foto permite conferir forma e proporêÂ§êÂ£o antes de produzir outras vistas.",
-    "tarefa": "Aprove uma base antes de variar a cêÂ¢mera",
+    "observacao": "O objeto ao lado da foto permite conferir forma e proporção antes de produzir outras vistas.",
+    "tarefa": "Aprove uma base antes de variar a câmera",
     "resumo": [
-      "ObrigatêÂ³rio: corpo cilêÂ­ndrico, verde fosco e tampa preta",
-      "VariaêÂ§êÂ£o permitida: distêÂ¢ncia e altura da cêÂ¢mera",
-      "Nome de lente nêÂ£o garante uma cêÂ¢mera fisicamente correta."
+      "Obrigatório: corpo cilíndrico, verde fosco e tampa preta",
+      "Variação permitida: distância e altura da câmera",
+      "Nome de lente não garante uma câmera fisicamente correta."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Aprovar somente se corpo, tampa e cor atendem êÂ  ficha. Depois variar o ponto de vista preservando o produto.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Aprovar somente se corpo, tampa e cor atendem à ficha. Depois variar o ponto de vista preservando o produto.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Estado: aprovada, revisar ou pendente",
     "cartoes": [
       [
@@ -296,624 +296,624 @@
         "Corrigir a identidade"
       ],
       [
-        "Uma boa iluminaêÂ§êÂ£o compensa trocar o produto?",
-        "NêÂ£o. A referêÂªncia precisa preservar as caracterêÂ­sticas obrigatêÂ³rias."
+        "Uma boa iluminação compensa trocar o produto?",
+        "Não. A referência precisa preservar as características obrigatórias."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "a base tem uma decisêÂ£o e uma evidêÂªncia"
+        "Que evidência mostraria que você terminou esta prática?",
+        "a base tem uma decisão e uma evidência"
       ]
     ]
   },
   {
     "titulo": "Crie um guia curto de marca",
-    "entrega": "registrar paleta, texto e restriêÂ§êÂµes numa pêÂ¡gina",
-    "dor": "Uma marca perde unidade quando cada imagem usa uma cor e um tom. Um guia curto reduz decisêÂµes contraditêÂ³rias.",
+    "entrega": "registrar paleta, texto e restrições numa página",
+    "dor": "Uma marca perde unidade quando cada imagem usa uma cor e um tom. Um guia curto reduz decisões contraditórias.",
     "antes": "Use verde exato em qualquer sombra e textura.",
-    "depois": "Use #66755B como referêÂªncia de verde. Confira a aparêÂªncia na imagem; aplique cores exatas em êÂ¡reas sêÂ³lidas no editor.",
+    "depois": "Use #66755B como referência de verde. Confira a aparência na imagem; aplique cores exatas em áreas sólidas no editor.",
     "campos": [
-      "Verde de referêÂªncia: #66755B; creme: #F4EEE2",
+      "Verde de referência: #66755B; creme: #F4EEE2",
       "Apoio: ocre #A87732; texto escuro #242820",
-      "Linguagem: pausa cotidiana; sem promessas têÂ©cnicas"
+      "Linguagem: pausa cotidiana; sem promessas técnicas"
     ],
     "passos": [
-      "Copie nas Notas a paleta fornecida ou escolha trêÂªs cores da sua marca. Registre o cêÂ³digo se souber; caso contrêÂ¡rio, uma amostra.",
-      "Defina uma frase principal: Brisa, uma pausa cotidiana. Acrescente duas restriêÂ§êÂµes de conteêÂºdo.",
-      "Observe a garrafa ilustrada e as amostras. Anote por que sombra e luz podem mudar a aparêÂªncia do verde."
+      "Copie nas Notas a paleta fornecida ou escolha três cores da sua marca. Registre o código se souber; caso contrário, uma amostra.",
+      "Defina uma frase principal: Brisa, uma pausa cotidiana. Acrescente duas restrições de conteúdo.",
+      "Observe a garrafa ilustrada e as amostras. Anote por que sombra e luz podem mudar a aparência do verde."
     ],
-    "molde": "Marca: Brisa.\nCores: verde #66755B; creme #F4EEE2; ocre #A87732.\nFrase: Brisa, uma pausa cotidiana.\nNêÂ£o afirmar: capacidade e isolamento têÂ©rmico sem dados.\nTexto final: escuro sobre fundo claro; conferir no tamanho de uso.",
-    "pronto": "o guia registra cores, frase e duas restriêÂ§êÂµes",
-    "confira": "CêÂ³digo de cor orienta; geraêÂ§êÂ£o nêÂ£o garante equivalêÂªncia exata.",
-    "calma": "NêÂ£o precisa memorizar HEX. Copie os cêÂ³digos do exemplo e guarde as amostras junto da ficha.",
-    "q": "O verde sob sombra parece diferente da amostra. Qual conclusêÂ£o êÂ© adequada?",
+    "molde": "Marca: Brisa.\nCores: verde #66755B; creme #F4EEE2; ocre #A87732.\nFrase: Brisa, uma pausa cotidiana.\nNão afirmar: capacidade e isolamento térmico sem dados.\nTexto final: escuro sobre fundo claro; conferir no tamanho de uso.",
+    "pronto": "o guia registra cores, frase e duas restrições",
+    "confira": "Código de cor orienta; geração não garante equivalência exata.",
+    "calma": "Não precisa memorizar HEX. Copie os códigos do exemplo e guarde as amostras junto da ficha.",
+    "q": "O verde sob sombra parece diferente da amostra. Qual conclusão é adequada?",
     "opcoes": [
       "O modelo garantiu a cor exata",
-      "AparêÂªncia precisa de conferêÂªncia",
-      "Qualquer verde serve sem revisêÂ£o"
+      "Aparência precisa de conferência",
+      "Qualquer verde serve sem revisão"
     ],
     "correta": 1,
-    "observacao": "As amostras sêÂ£o êÂ¡reas sêÂ³lidas. A garrafa recebe luz e sombra, por isso sua aparêÂªncia varia.",
+    "observacao": "As amostras são áreas sólidas. A garrafa recebe luz e sombra, por isso sua aparência varia.",
     "tarefa": "Crie um guia curto de marca",
     "resumo": [
-      "Verde de referêÂªncia: #66755B; creme: #F4EEE2",
+      "Verde de referência: #66755B; creme: #F4EEE2",
       "Apoio: ocre #A87732; texto escuro #242820",
-      "CêÂ³digo de cor orienta; geraêÂ§êÂ£o nêÂ£o garante equivalêÂªncia exata."
+      "Código de cor orienta; geração não garante equivalência exata."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Use #66755B como referêÂªncia de verde. Confira a aparêÂªncia na imagem; aplique cores exatas em êÂ¡reas sêÂ³lidas no editor.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Linguagem: pausa cotidiana; sem promessas têÂ©cnicas",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Use #66755B como referência de verde. Confira a aparência na imagem; aplique cores exatas em áreas sólidas no editor.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Linguagem: pausa cotidiana; sem promessas técnicas",
     "cartoes": [
       [
-        "O verde sob sombra parece diferente da amostra. Qual conclusêÂ£o êÂ© adequada?",
-        "AparêÂªncia precisa de conferêÂªncia"
+        "O verde sob sombra parece diferente da amostra. Qual conclusão é adequada?",
+        "Aparência precisa de conferência"
       ],
       [
-        "O cêÂ³digo de cor garante aparêÂªncia idêÂªntica em qualquer sombra?",
-        "NêÂ£o. Luz e material afetam a aparêÂªncia, que deve ser conferida."
+        "O código de cor garante aparência idêntica em qualquer sombra?",
+        "Não. Luz e material afetam a aparência, que deve ser conferida."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "o guia registra cores, frase e duas restriêÂ§êÂµes"
+        "Que evidência mostraria que você terminou esta prática?",
+        "o guia registra cores, frase e duas restrições"
       ]
     ]
   },
   {
     "titulo": "Separe texto e imagem no cartaz",
-    "entrega": "planejar uma peêÂ§a com uma mensagem principal e texto editêÂ¡vel",
-    "dor": "Uma letra errada nêÂ£o deveria exigir gerar o produto novamente. Texto separado facilita revisêÂ£o e adaptaêÂ§êÂ£o.",
-    "antes": "Texto, foto e preêÂ§o viram uma êÂºnica imagem sem original.",
-    "depois": "Guardar a imagem limpa. Colocar Brisa, uma pausa cotidiana como têÂ­tulo separado e revisar antes de exportar.",
+    "entrega": "planejar uma peça com uma mensagem principal e texto editável",
+    "dor": "Uma letra errada não deveria exigir gerar o produto novamente. Texto separado facilita revisão e adaptação.",
+    "antes": "Texto, foto e preço viram uma única imagem sem original.",
+    "depois": "Guardar a imagem limpa. Colocar Brisa, uma pausa cotidiana como título separado e revisar antes de exportar.",
     "campos": [
       "Mensagem principal: Brisa, uma pausa cotidiana",
-      "Imagem: produto inteiro e êÂ¡rea livre acima",
-      "Texto: camada separada, revisêÂ¡vel no editor"
+      "Imagem: produto inteiro e área livre acima",
+      "Texto: camada separada, revisável no editor"
     ],
     "passos": [
-      "Desenhe no papel um cartaz vertical com lugar para produto, têÂ­tulo e uma linha secundêÂ¡ria.",
-      "Escreva o têÂ­tulo exato e indique qual texto deve chamar atenêÂ§êÂ£o primeiro. Use sêÂ³ informaêÂ§êÂµes fornecidas.",
-      "Anote o editor que conhece para manter texto separado. Se ainda nêÂ£o conhece um, escreva editor a escolher e mantenha o desenho como plano."
+      "Desenhe no papel um cartaz vertical com lugar para produto, título e uma linha secundária.",
+      "Escreva o título exato e indique qual texto deve chamar atenção primeiro. Use só informações fornecidas.",
+      "Anote o editor que conhece para manter texto separado. Se ainda não conhece um, escreva editor a escolher e mantenha o desenho como plano."
     ],
-    "molde": "TêÂ­tulo exato: Brisa, uma pausa cotidiana.\nLinha secundêÂ¡ria: ConheêÂ§a a coleêÂ§êÂ£o fictêÂ­cia.\nImagem-base: <arquivo limpo ou pendente>.\nêÂrea de têÂ­tulo: <posiêÂ§êÂ£o com espaêÂ§o>.\nEditor: <nome ou a escolher>.\nConferir: grafia, tamanho e contraste.",
-    "pronto": "o desenho distingue imagem, têÂ­tulo e texto secundêÂ¡rio",
-    "confira": "Texto legêÂ­vel ainda precisa de revisêÂ£o de grafia e informaêÂ§êÂ£o.",
-    "calma": "Se nêÂ£o usa camadas, mantenha sempre a imagem sem texto. Seu plano pode ser feito no papel.",
-    "q": "Uma palavra precisa mudar. Qual organizaêÂ§êÂ£o facilita a revisêÂ£o?",
+    "molde": "Título exato: Brisa, uma pausa cotidiana.\nLinha secundária: Conheça a coleção fictícia.\nImagem-base: <arquivo limpo ou pendente>.\nÁrea de título: <posição com espaço>.\nEditor: <nome ou a escolher>.\nConferir: grafia, tamanho e contraste.",
+    "pronto": "o desenho distingue imagem, título e texto secundário",
+    "confira": "Texto legível ainda precisa de revisão de grafia e informação.",
+    "calma": "Se não usa camadas, mantenha sempre a imagem sem texto. Seu plano pode ser feito no papel.",
+    "q": "Uma palavra precisa mudar. Qual organização facilita a revisão?",
     "opcoes": [
       "Texto em camada separada",
-      "Uma êÂºnica imagem sem original",
-      "TêÂ­tulo muito pequeno e escondido"
+      "Uma única imagem sem original",
+      "Título muito pequeno e escondido"
     ],
     "correta": 0,
     "observacao": "As faixas soltas representam texto que pode ser reposicionado sem alterar a foto do produto.",
     "tarefa": "Separe texto e imagem no cartaz",
     "resumo": [
       "Mensagem principal: Brisa, uma pausa cotidiana",
-      "Imagem: produto inteiro e êÂ¡rea livre acima",
-      "Texto legêÂ­vel ainda precisa de revisêÂ£o de grafia e informaêÂ§êÂ£o."
+      "Imagem: produto inteiro e área livre acima",
+      "Texto legível ainda precisa de revisão de grafia e informação."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Guardar a imagem limpa. Colocar Brisa, uma pausa cotidiana como têÂ­tulo separado e revisar antes de exportar.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Texto: camada separada, revisêÂ¡vel no editor",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Guardar a imagem limpa. Colocar Brisa, uma pausa cotidiana como título separado e revisar antes de exportar.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Texto: camada separada, revisável no editor",
     "cartoes": [
       [
-        "Uma palavra precisa mudar. Qual organizaêÂ§êÂ£o facilita a revisêÂ£o?",
+        "Uma palavra precisa mudar. Qual organização facilita a revisão?",
         "Texto em camada separada"
       ],
       [
-        "Por que guardar a imagem limpa antes de acrescentar têÂ­tulo?",
+        "Por que guardar a imagem limpa antes de acrescentar título?",
         "Para corrigir o texto sem precisar reconstruir o produto."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "o desenho distingue imagem, têÂ­tulo e texto secundêÂ¡rio"
+        "Que evidência mostraria que você terminou esta prática?",
+        "o desenho distingue imagem, título e texto secundário"
       ]
     ]
   },
   {
-    "titulo": "Desenhe um infogrêÂ¡fico sem inventar dados",
-    "entrega": "organizar trêÂªs partes do produto com rêÂ³tulos verificêÂ¡veis",
-    "dor": "Setas e nêÂºmeros dêÂ£o aparêÂªncia de precisêÂ£o. Eles sêÂ³ ajudam quando apontam para informaêÂ§êÂ£o verdadeira.",
+    "titulo": "Desenhe um infográfico sem inventar dados",
+    "entrega": "organizar três partes do produto com rótulos verificáveis",
+    "dor": "Setas e números dão aparência de precisão. Eles só ajudam quando apontam para informação verdadeira.",
     "antes": "Inventar 24 horas de isolamento porque o cartaz parece profissional.",
-    "depois": "Mostrar apenas tampa, corpo e base, que podem ser observados. NêÂ£o afirmar capacidade nem desempenho.",
+    "depois": "Mostrar apenas tampa, corpo e base, que podem ser observados. Não afirmar capacidade nem desempenho.",
     "campos": [
-      "RêÂ³tulo 1: tampa ê¢â â parte superior",
-      "RêÂ³tulo 2: corpo ê¢â â êÂ¡rea cilêÂ­ndrica verde",
-      "RêÂ³tulo 3: base ê¢â â apoio inferior"
+      "Rótulo 1: tampa → parte superior",
+      "Rótulo 2: corpo → área cilíndrica verde",
+      "Rótulo 3: base → apoio inferior"
     ],
     "passos": [
-      "Desenhe uma garrafa simples no papel ou abra uma foto prêÂ³pria nas Notas.",
-      "Trace trêÂªs linhas para tampa, corpo e base. Escreva cada nome perto da linha correspondente.",
-      "Confira se as linhas chegam êÂ  parte correta. Risque dados sem fonte. No papel, escreva rêÂ³tulos em tiras separadas; no editor, use textos separados da imagem."
+      "Desenhe uma garrafa simples no papel ou abra uma foto própria nas Notas.",
+      "Trace três linhas para tampa, corpo e base. Escreva cada nome perto da linha correspondente.",
+      "Confira se as linhas chegam à parte correta. Risque dados sem fonte. No papel, escreva rótulos em tiras separadas; no editor, use textos separados da imagem."
     ],
-    "molde": "Fonte: aparêÂªncia observêÂ¡vel da garrafa.\nTampa ê¢â â parte superior.\nCorpo ê¢â â cilindro verde.\nBase ê¢â â apoio inferior.\nNêÂ£o informado: capacidade, composiêÂ§êÂ£o e isolamento.\nRevisêÂ£o: cada linha aponta para a parte certa?",
-    "pronto": "trêÂªs rêÂ³tulos apontam corretamente e nêÂ£o hêÂ¡ dado inventado",
-    "confira": "Um desenho convincente nêÂ£o transforma suposiêÂ§êÂ£o em informaêÂ§êÂ£o.",
-    "calma": "NêÂ£o desenha bem? FaêÂ§a um retêÂ¢ngulo para o corpo e um pequeno bloco para a tampa. O objetivo sêÂ£o as relaêÂ§êÂµes.",
-    "q": "Qual informaêÂ§êÂ£o pode entrar com base sêÂ³ na imagem do exemplo?",
+    "molde": "Fonte: aparência observável da garrafa.\nTampa → parte superior.\nCorpo → cilindro verde.\nBase → apoio inferior.\nNão informado: capacidade, composição e isolamento.\nRevisão: cada linha aponta para a parte certa?",
+    "pronto": "três rótulos apontam corretamente e não há dado inventado",
+    "confira": "Um desenho convincente não transforma suposição em informação.",
+    "calma": "Não desenha bem? Faça um retângulo para o corpo e um pequeno bloco para a tampa. O objetivo são as relações.",
+    "q": "Qual informação pode entrar com base só na imagem do exemplo?",
     "opcoes": [
-      "MantêÂ©m temperatura por 24 horas",
+      "Mantém temperatura por 24 horas",
       "Tampa na parte superior",
-      "Possui certificaêÂ§êÂ£o internacional"
+      "Possui certificação internacional"
     ],
     "correta": 1,
-    "observacao": "TrêÂªs linhas ligam rêÂ³tulos vazios êÂ s partes. Na prêÂ¡tica, vocêÂª escreve somente nomes verificêÂ¡veis.",
-    "tarefa": "Desenhe um infogrêÂ¡fico sem inventar dados",
+    "observacao": "Três linhas ligam rótulos vazios às partes. Na prática, você escreve somente nomes verificáveis.",
+    "tarefa": "Desenhe um infográfico sem inventar dados",
     "resumo": [
-      "RêÂ³tulo 1: tampa ê¢â â parte superior",
-      "RêÂ³tulo 2: corpo ê¢â â êÂ¡rea cilêÂ­ndrica verde",
-      "Um desenho convincente nêÂ£o transforma suposiêÂ§êÂ£o em informaêÂ§êÂ£o."
+      "Rótulo 1: tampa → parte superior",
+      "Rótulo 2: corpo → área cilíndrica verde",
+      "Um desenho convincente não transforma suposição em informação."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Mostrar apenas tampa, corpo e base, que podem ser observados. NêÂ£o afirmar capacidade nem desempenho.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: RêÂ³tulo 3: base ê¢â â apoio inferior",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Mostrar apenas tampa, corpo e base, que podem ser observados. Não afirmar capacidade nem desempenho.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Rótulo 3: base → apoio inferior",
     "cartoes": [
       [
-        "Qual informaêÂ§êÂ£o pode entrar com base sêÂ³ na imagem do exemplo?",
+        "Qual informação pode entrar com base só na imagem do exemplo?",
         "Tampa na parte superior."
       ],
       [
-        "Uma ilustraêÂ§êÂ£o bonita comprova capacidade ou isolamento da garrafa?",
-        "NêÂ£o. Esses dados precisam de uma fonte prêÂ³pria."
+        "Uma ilustração bonita comprova capacidade ou isolamento da garrafa?",
+        "Não. Esses dados precisam de uma fonte própria."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "trêÂªs rêÂ³tulos apontam corretamente e nêÂ£o hêÂ¡ dado inventado"
+        "Que evidência mostraria que você terminou esta prática?",
+        "três rótulos apontam corretamente e não há dado inventado"
       ]
     ]
   },
   {
     "titulo": "Produza duas cenas mantendo a personagem",
-    "entrega": "criar duas variaêÂ§êÂµes de ambiente com identidade conferida",
-    "dor": "Trocar tudo ao mesmo tempo impede entender o resultado. Uma pergunta dêÂ¡ direêÂ§êÂ£o êÂ  exploraêÂ§êÂ£o.",
+    "entrega": "criar duas variações de ambiente com identidade conferida",
+    "dor": "Trocar tudo ao mesmo tempo impede entender o resultado. Uma pergunta dá direção à exploração.",
     "antes": "Mudar produto, pessoa, luz e fundo em cada tentativa.",
-    "depois": "Comparar cafêÂ© e parque mantendo garrafa, formato e tamanho aproximado. Julgar qual cenêÂ¡rio comunica melhor uma pausa.",
+    "depois": "Comparar café e parque mantendo garrafa, formato e tamanho aproximado. Julgar qual cenário comunica melhor uma pausa.",
     "campos": [
-      "Pessoa fixa: mesmo rosto, cabelo e roupa da referêÂªncia",
+      "Pessoa fixa: mesmo rosto, cabelo e roupa da referência",
       "Produto fixo: mesmo corpo, verde e tampa preta",
-      "Muda: ambiente do cafêÂ© para parque"
+      "Muda: ambiente do café para parque"
     ],
     "passos": [
-      "Abra pessoa-base salva na galeria apêÂ³s a aula 5. Sem ela, use uma foto prêÂ³pria autorizada de pessoa com produto. Registre as caracterêÂ­sticas dessa referêÂªncia antes de continuar.",
-      "Envie a base ao chat, cole o pedido e salve como pessoa-cafe. Reenvie a base original e troque janela de cafêÂ© por banco de parque êÂ  sombra. Salve como pessoa-parque.",
-      "Compare rosto, cabelo, roupa, corpo e tampa da garrafa. Salve as aprovadas como pessoa-cafe e pessoa-parque. Marque qualquer desvio como revisêÂ£o."
+      "Abra pessoa-base salva na galeria após a aula 5. Sem ela, use uma foto própria autorizada de pessoa com produto. Registre as características dessa referência antes de continuar.",
+      "Envie a base ao chat, cole o pedido e salve como pessoa-cafe. Reenvie a base original e troque janela de café por banco de parque à sombra. Salve como pessoa-parque.",
+      "Compare rosto, cabelo, roupa, corpo e tampa da garrafa. Salve as aprovadas como pessoa-cafe e pessoa-parque. Marque qualquer desvio como revisão."
     ],
-    "molde": "Use a referêÂªncia anexada de pessoa e produto. Preserve rosto, cabelo, blusa e garrafa. Mostre a pessoa segurando a garrafa junto de uma janela de cafêÂ©. Mantenha a garrafa inteira e o contato natural da mêÂ£o. Sem texto.",
-    "pronto": "duas novas cenas foram salvas e comparadas êÂ  base",
-    "confira": "Ambiente diferente nêÂ£o autoriza trocar a identidade do produto.",
-    "calma": "Use a base da aula 5 ou uma foto prêÂ³pria autorizada de pessoa com produto. Preserve as caracterêÂ­sticas dessa foto. Sem geraêÂ§êÂ£o disponêÂ­vel, mantenha as cenas pendentes.",
-    "q": "Qual comparaêÂ§êÂ£o ajuda a entender o papel do ambiente?",
+    "molde": "Use a referência anexada de pessoa e produto. Preserve rosto, cabelo, blusa e garrafa. Mostre a pessoa segurando a garrafa junto de uma janela de café. Mantenha a garrafa inteira e o contato natural da mão. Sem texto.",
+    "pronto": "duas novas cenas foram salvas e comparadas à base",
+    "confira": "Ambiente diferente não autoriza trocar a identidade do produto.",
+    "calma": "Use a base da aula 5 ou uma foto própria autorizada de pessoa com produto. Preserve as características dessa foto. Sem geração disponível, mantenha as cenas pendentes.",
+    "q": "Qual comparação ajuda a entender o papel do ambiente?",
     "opcoes": [
-      "Mesma garrafa, dois cenêÂ¡rios",
+      "Mesma garrafa, dois cenários",
       "Dois produtos e duas personagens",
       "Todas as escolhas trocadas juntas"
     ],
     "correta": 0,
-    "observacao": "A ilustraêÂ§êÂ£o demonstra somente continuidade do produto entre ambientes. Na sua prêÂ¡tica, compare tambêÂ©m rosto, cabelo, blusa e mêÂ£os da personagem.",
+    "observacao": "A ilustração demonstra somente continuidade do produto entre ambientes. Na sua prática, compare também rosto, cabelo, blusa e mãos da personagem.",
     "tarefa": "Produza duas cenas mantendo a personagem",
     "resumo": [
-      "Volte êÂ  base aprovada em cada nova variaêÂ§êÂ£o.",
-      "Troque o cenêÂ¡rio e preserve pessoa e produto.",
+      "Volte à base aprovada em cada nova variação.",
+      "Troque o cenário e preserve pessoa e produto.",
       "Compare rosto, roupa e garrafa antes de aprovar."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Comparar cafêÂ© e parque mantendo garrafa, formato e tamanho aproximado. Julgar qual cenêÂ¡rio comunica melhor uma pausa.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Comparar café e parque mantendo garrafa, formato e tamanho aproximado. Julgar qual cenário comunica melhor uma pausa.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Fixo: garrafa, formato e tamanho aproximado",
     "cartoes": [
       [
-        "Qual comparaêÂ§êÂ£o ajuda a entender o papel do ambiente?",
-        "Mesma garrafa, dois cenêÂ¡rios"
+        "Qual comparação ajuda a entender o papel do ambiente?",
+        "Mesma garrafa, dois cenários"
       ],
       [
         "Como impedir que uma nova cena acumule desvios da anterior?",
         "Reenviar a base aprovada e preservar explicitamente pessoa e produto."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "duas novas cenas foram salvas e comparadas êÂ  base"
+        "Que evidência mostraria que você terminou esta prática?",
+        "duas novas cenas foram salvas e comparadas à base"
       ]
     ]
   },
   {
     "titulo": "Planeje seis cenas antes de produzir",
-    "entrega": "montar uma sequêÂªncia de seis quadros com funêÂ§êÂµes distintas",
-    "dor": "Seis imagens bonitas nêÂ£o formam necessariamente uma histêÂ³ria. Cada quadro precisa acrescentar informaêÂ§êÂ£o.",
-    "antes": "Seis closes iguais da garrafa, sem aêÂ§êÂ£o nem mudanêÂ§a de informaêÂ§êÂ£o.",
-    "depois": "Ambiente, escolha, uso, detalhe, conjunto e encerramento. Uma funêÂ§êÂ£o por quadro, sempre com o mesmo produto.",
+    "entrega": "montar uma sequência de seis quadros com funções distintas",
+    "dor": "Seis imagens bonitas não formam necessariamente uma história. Cada quadro precisa acrescentar informação.",
+    "antes": "Seis closes iguais da garrafa, sem ação nem mudança de informação.",
+    "depois": "Ambiente, escolha, uso, detalhe, conjunto e encerramento. Uma função por quadro, sempre com o mesmo produto.",
     "campos": [
       "1 ambiente; 2 escolha; 3 uso",
       "4 detalhe; 5 conjunto; 6 encerramento",
-      "Fixo: verde fosco, corpo cilêÂ­ndrico e tampa preta"
+      "Fixo: verde fosco, corpo cilíndrico e tampa preta"
     ],
     "passos": [
-      "Dobre uma folha em seis partes ou faêÂ§a seis linhas nas Notas.",
-      "Preencha seis linhas: cafêÂ©; mêÂ£o escolhe garrafa; pessoa segura; detalhe da tampa; garrafa com bolsa; produto com êÂ¡rea para têÂ­tulo.",
-      "Em cada linha, escreva funêÂ§êÂ£o, enquadramento e referêÂªncia. Use o molde como exemplo. Se dois quadros repetirem informaêÂ§êÂ£o, mude a funêÂ§êÂ£o de um deles."
+      "Dobre uma folha em seis partes ou faça seis linhas nas Notas.",
+      "Preencha seis linhas: café; mão escolhe garrafa; pessoa segura; detalhe da tampa; garrafa com bolsa; produto com área para título.",
+      "Em cada linha, escreva função, enquadramento e referência. Use o molde como exemplo. Se dois quadros repetirem informação, mude a função de um deles."
     ],
-    "molde": "1 CafêÂ©: situar o lugar; plano amplo.\n2 Escolha: mêÂ£o se aproxima; produto inteiro.\n3 Uso: pessoa segura; mostra escala.\n4 Detalhe: tampa; aproximaêÂ§êÂ£o.\n5 Conjunto: garrafa e bolsa; contexto.\n6 Encerramento: produto inteiro e espaêÂ§o para têÂ­tulo.\nReferêÂªncia fixa: <foto do produto>.",
-    "pronto": "os seis quadros têÂªm funêÂ§êÂ£o e enquadramento",
-    "confira": "O planejamento nêÂ£o equivale a seis arquivos finais prontos.",
-    "calma": "NêÂ£o precisa desenhar pessoas. Use formas simples e frases sobre aêÂ§êÂ£o e recorte.",
+    "molde": "1 Café: situar o lugar; plano amplo.\n2 Escolha: mão se aproxima; produto inteiro.\n3 Uso: pessoa segura; mostra escala.\n4 Detalhe: tampa; aproximação.\n5 Conjunto: garrafa e bolsa; contexto.\n6 Encerramento: produto inteiro e espaço para título.\nReferência fixa: <foto do produto>.",
+    "pronto": "os seis quadros têm função e enquadramento",
+    "confira": "O planejamento não equivale a seis arquivos finais prontos.",
+    "calma": "Não precisa desenhar pessoas. Use formas simples e frases sobre ação e recorte.",
     "q": "Dois quadros mostram o mesmo detalhe. O que revisar?",
     "opcoes": [
-      "A funêÂ§êÂ£o de um quadro",
+      "A função de um quadro",
       "Todas as cores da marca",
       "O nome das pastas de entrega"
     ],
     "correta": 0,
-    "observacao": "Os cartêÂµes representam etapas da sequêÂªncia. A produêÂ§êÂ£o final acontece depois, uma peêÂ§a por vez.",
+    "observacao": "Os cartões representam etapas da sequência. A produção final acontece depois, uma peça por vez.",
     "tarefa": "Planeje seis cenas antes de produzir",
     "resumo": [
       "1 ambiente; 2 escolha; 3 uso",
       "4 detalhe; 5 conjunto; 6 encerramento",
-      "O planejamento nêÂ£o equivale a seis arquivos finais prontos."
+      "O planejamento não equivale a seis arquivos finais prontos."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Ambiente, escolha, uso, detalhe, conjunto e encerramento. Uma funêÂ§êÂ£o por quadro, sempre com o mesmo produto.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Fixo: verde fosco, corpo cilêÂ­ndrico e tampa preta",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Ambiente, escolha, uso, detalhe, conjunto e encerramento. Uma função por quadro, sempre com o mesmo produto.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Fixo: verde fosco, corpo cilíndrico e tampa preta",
     "cartoes": [
       [
         "Dois quadros mostram o mesmo detalhe. O que revisar?",
-        "A funêÂ§êÂ£o de um quadro"
+        "A função de um quadro"
       ],
       [
-        "O que fazer quando dois quadros repetem a mesma informaêÂ§êÂ£o?",
-        "Mudar a funêÂ§êÂ£o ou o enquadramento de um deles."
+        "O que fazer quando dois quadros repetem a mesma informação?",
+        "Mudar a função ou o enquadramento de um deles."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "os seis quadros têÂªm funêÂ§êÂ£o e enquadramento"
+        "Que evidência mostraria que você terminou esta prática?",
+        "os seis quadros têm função e enquadramento"
       ]
     ]
   },
   {
-    "titulo": "Revise a sequêÂªncia antes de ampliar",
-    "entrega": "identificar um desvio e escolher a prêÂ³xima correêÂ§êÂ£o",
-    "dor": "Um quadro pequeno pode esconder defeitos. Ampliar a colagem nêÂ£o recupera detalhes confiêÂ¡veis.",
+    "titulo": "Revise a sequência antes de ampliar",
+    "entrega": "identificar um desvio e escolher a próxima correção",
+    "dor": "Um quadro pequeno pode esconder defeitos. Ampliar a colagem não recupera detalhes confiáveis.",
     "antes": "Recortar um quadrinho e chamar o arquivo ampliado de foto final.",
-    "depois": "Usar o quadro como referêÂªncia. Produzir a peêÂ§a individualmente e conferir produto, personagem e tamanho de uso.",
+    "depois": "Usar o quadro como referência. Produzir a peça individualmente e conferir produto, personagem e tamanho de uso.",
     "campos": [
       "Continuidade: mesmo produto e figurino",
       "Detalhe: observar no tamanho previsto",
-      "DecisêÂ£o: produzir individualmente ou corrigir referêÂªncia"
+      "Decisão: produzir individualmente ou corrigir referência"
     ],
     "passos": [
-      "Observe as trêÂªs impressêÂµes da ilustraêÂ§êÂ£o ou trêÂªs imagens suas do mesmo produto.",
-      "Nas Notas, marque qual peêÂ§a foge da identidade. No exemplo, procure mudanêÂ§a de cor da garrafa e da tampa.",
-      "Escreva uma correêÂ§êÂ£o e indique o que deve ficar igual. Registre que um quadro de planejamento ainda precisa de produêÂ§êÂ£o prêÂ³pria."
+      "Observe as três impressões da ilustração ou três imagens suas do mesmo produto.",
+      "Nas Notas, marque qual peça foge da identidade. No exemplo, procure mudança de cor da garrafa e da tampa.",
+      "Escreva uma correção e indique o que deve ficar igual. Registre que um quadro de planejamento ainda precisa de produção própria."
     ],
-    "molde": "PeêÂ§a observada: <qual>.\nDesvio: <caracterêÂ­stica>.\nCorreêÂ§êÂ£o: <uma mudanêÂ§a>.\nPreservar: <demais caracterêÂ­sticas>.\nDestino final e dimensêÂ£o: <conhecidos ou a confirmar>.\nEstado: planejamento, revisêÂ£o ou final.",
-    "pronto": "um desvio tem correêÂ§êÂ£o e estado declarado",
+    "molde": "Peça observada: <qual>.\nDesvio: <característica>.\nCorreção: <uma mudança>.\nPreservar: <demais características>.\nDestino final e dimensão: <conhecidos ou a confirmar>.\nEstado: planejamento, revisão ou final.",
+    "pronto": "um desvio tem correção e estado declarado",
     "confira": "Uma imagem ampliada pode inventar textura em vez de recuperar detalhe.",
-    "calma": "NêÂ£o consegue ver a tampa? Registre detalhe insuficiente e peêÂ§a um recorte mais prêÂ³ximo antes de aprovar.",
+    "calma": "Não consegue ver a tampa? Registre detalhe insuficiente e peça um recorte mais próximo antes de aprovar.",
     "q": "O quadro fica borrado ao ampliar. O que fazer?",
     "opcoes": [
-      "Chamar o borrêÂ£o de textura premium",
-      "Produzir a peêÂ§a individualmente",
-      "Repetir a ampliaêÂ§êÂ£o indefinidamente"
+      "Chamar o borrão de textura premium",
+      "Produzir a peça individualmente",
+      "Repetir a ampliação indefinidamente"
     ],
     "correta": 1,
     "observacao": "A garrafa azul com tampa vermelha destoa. A cor precisa ser restaurada sem trocar a forma.",
-    "tarefa": "Revise a sequêÂªncia antes de ampliar",
+    "tarefa": "Revise a sequência antes de ampliar",
     "resumo": [
       "Continuidade: mesmo produto e figurino",
       "Detalhe: observar no tamanho previsto",
       "Uma imagem ampliada pode inventar textura em vez de recuperar detalhe."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Usar o quadro como referêÂªncia. Produzir a peêÂ§a individualmente e conferir produto, personagem e tamanho de uso.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: DecisêÂ£o: produzir individualmente ou corrigir referêÂªncia",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Usar o quadro como referência. Produzir a peça individualmente e conferir produto, personagem e tamanho de uso.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Decisão: produzir individualmente ou corrigir referência",
     "cartoes": [
       [
         "O quadro fica borrado ao ampliar. O que fazer?",
-        "Produzir a peêÂ§a individualmente"
+        "Produzir a peça individualmente"
       ],
       [
-        "Recortar e ampliar um quadro cria detalhe confiêÂ¡vel?",
-        "NêÂ£o. Use-o como referêÂªncia e produza a peêÂ§a final separadamente."
+        "Recortar e ampliar um quadro cria detalhe confiável?",
+        "Não. Use-o como referência e produza a peça final separadamente."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "um desvio tem correêÂ§êÂ£o e estado declarado"
+        "Que evidência mostraria que você terminou esta prática?",
+        "um desvio tem correção e estado declarado"
       ]
     ]
   },
   {
     "titulo": "Edite uma coisa e compare com a base",
-    "entrega": "escrever uma ediêÂ§êÂ£o curta e avaliar mudanêÂ§a indesejada",
-    "dor": "EdiêÂ§êÂµes sucessivas podem afastar o produto da referêÂªncia. Voltar êÂ  base ajuda a perceber o desvio.",
-    "antes": "Melhore tudo e continue editando a êÂºltima tentativa sem comparar.",
-    "depois": "Troque sêÂ³ a parede por cinza claro. Preserve corpo, tampa e enquadramento. Compare com a primeira base aprovada.",
+    "entrega": "escrever uma edição curta e avaliar mudança indesejada",
+    "dor": "Edições sucessivas podem afastar o produto da referência. Voltar à base ajuda a perceber o desvio.",
+    "antes": "Melhore tudo e continue editando a última tentativa sem comparar.",
+    "depois": "Troque só a parede por cinza claro. Preserve corpo, tampa e enquadramento. Compare com a primeira base aprovada.",
     "campos": [
       "Alterar: apenas a cor da parede",
       "Preservar: produto e enquadramento",
-      "Comparar: original aprovado e nova versêÂ£o"
+      "Comparar: original aprovado e nova versão"
     ],
     "passos": [
-      "Abra uma imagem sua ou use as impressêÂµes ilustradas. Escreva uma êÂºnica mudanêÂ§a de fundo.",
-      "Copie o pedido. Nas Notas, descreva corpo, cor e tampa do produto escolhido. Se executar, guarde o original antes e salve a ediêÂ§êÂ£o como nova cêÂ³pia.",
-      "Se editou, compare seus dois arquivos. Sem execuêÂ§êÂ£o, compare as duas impressêÂµes ilustradas. Registre um item preservado e outro a inspecionar; use nêÂ£o avaliêÂ¡vel para detalhes pequenos."
+      "Abra uma imagem sua ou use as impressões ilustradas. Escreva uma única mudança de fundo.",
+      "Copie o pedido. Nas Notas, descreva corpo, cor e tampa do produto escolhido. Se executar, guarde o original antes e salve a edição como nova cópia.",
+      "Se editou, compare seus dois arquivos. Sem execução, compare as duas impressões ilustradas. Registre um item preservado e outro a inspecionar; use não avaliável para detalhes pequenos."
     ],
-    "molde": "Edite a imagem-base anexada: troque somente a parede por cinza claro. Preserve o produto exatamente como aparece na referêÂªncia, incluindo corpo, cor, tampa e enquadramento. NêÂ£o altere a mêÂ£o nem sua posiêÂ§êÂ£o.",
-    "pronto": "o pedido limita a mudanêÂ§a e a comparaêÂ§êÂ£o tem evidêÂªncia",
-    "confira": "Compare com a base aprovada, nêÂ£o sêÂ³ com a tentativa anterior.",
-    "calma": "Se a ferramenta desviar repetidamente, volte ao original e simplifique. Guarde a tentativa como revisêÂ£o, nêÂ£o como final.",
-    "q": "A quinta ediêÂ§êÂ£o parece outro produto. Qual referêÂªncia usar?",
+    "molde": "Edite a imagem-base anexada: troque somente a parede por cinza claro. Preserve o produto exatamente como aparece na referência, incluindo corpo, cor, tampa e enquadramento. Não altere a mão nem sua posição.",
+    "pronto": "o pedido limita a mudança e a comparação tem evidência",
+    "confira": "Compare com a base aprovada, não só com a tentativa anterior.",
+    "calma": "Se a ferramenta desviar repetidamente, volte ao original e simplifique. Guarde a tentativa como revisão, não como final.",
+    "q": "A quinta edição parece outro produto. Qual referência usar?",
     "opcoes": [
       "A base aprovada",
       "Somente a quarta tentativa",
-      "Uma imagem aleatêÂ³ria da internet"
+      "Uma imagem aleatória da internet"
     ],
     "correta": 0,
-    "observacao": "As impressêÂµes ilustram uma mudanêÂ§a de parede. Corpo, mêÂ£o e tampa tambêÂ©m precisam ser conferidos.",
+    "observacao": "As impressões ilustram uma mudança de parede. Corpo, mão e tampa também precisam ser conferidos.",
     "tarefa": "Edite uma coisa e compare com a base",
     "resumo": [
       "Alterar: apenas a cor da parede",
       "Preservar: produto e enquadramento",
-      "Compare com a base aprovada, nêÂ£o sêÂ³ com a tentativa anterior."
+      "Compare com a base aprovada, não só com a tentativa anterior."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Troque sêÂ³ a parede por cinza claro. Preserve corpo, tampa e enquadramento. Compare com a primeira base aprovada.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Comparar: original aprovado e nova versêÂ£o",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Troque só a parede por cinza claro. Preserve corpo, tampa e enquadramento. Compare com a primeira base aprovada.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Comparar: original aprovado e nova versão",
     "cartoes": [
       [
-        "A quinta ediêÂ§êÂ£o parece outro produto. Qual referêÂªncia usar?",
+        "A quinta edição parece outro produto. Qual referência usar?",
         "A base aprovada"
       ],
       [
-        "Qual comparaêÂ§êÂ£o detecta perda de identidade ao longo de ediêÂ§êÂµes?",
+        "Qual comparação detecta perda de identidade ao longo de edições?",
         "Comparar cada resultado com a base aprovada."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "o pedido limita a mudanêÂ§a e a comparaêÂ§êÂ£o tem evidêÂªncia"
+        "Que evidência mostraria que você terminou esta prática?",
+        "o pedido limita a mudança e a comparação tem evidência"
       ]
     ]
   },
   {
-    "titulo": "Combine referêÂªncias sem misturar identidades",
+    "titulo": "Combine referências sem misturar identidades",
     "entrega": "associar pessoa, produto e ambiente a arquivos distintos",
-    "dor": "O gerador pode copiar detalhes da referêÂªncia errada. Declarar cada papel torna a revisêÂ£o mais objetiva.",
-    "antes": "Misture estas trêÂªs imagens e use tudo de todas elas.",
-    "depois": "A define a personagem fictêÂ­cia; B define a garrafa; C orienta sêÂ³ o cafêÂ©. NêÂ£o copiar outro produto ou outra roupa do ambiente.",
+    "dor": "O gerador pode copiar detalhes da referência errada. Declarar cada papel torna a revisão mais objetiva.",
+    "antes": "Misture estas três imagens e use tudo de todas elas.",
+    "depois": "A define a personagem fictícia; B define a garrafa; C orienta só o café. Não copiar outro produto ou outra roupa do ambiente.",
     "campos": [
       "A: personagem; rosto, cabelo e roupa",
       "B: produto; forma, cor e tampa",
-      "C: ambiente; cafêÂ© e luz"
+      "C: ambiente; café e luz"
     ],
     "passos": [
-      "Separe trêÂªs imagens prêÂ³prias ou autorizadas; se faltarem, desenhe trêÂªs caixas com o conteêÂºdo esperado.",
+      "Separe três imagens próprias ou autorizadas; se faltarem, desenhe três caixas com o conteúdo esperado.",
       "Nas Notas, nomeie A, B e C e escreva o que aproveitar e ignorar de cada uma.",
-      "Observe a composiêÂ§êÂ£o ilustrada. Confira se produto, pessoa e ambiente seguem os papêÂ©is; marque o que nêÂ£o consegue avaliar."
+      "Observe a composição ilustrada. Confira se produto, pessoa e ambiente seguem os papéis; marque o que não consegue avaliar."
     ],
-    "molde": "A: <arquivo ou pendente> ê¢â â pessoa fictêÂ­cia; ignorar cenêÂ¡rio.\nB: <arquivo ou pendente> ê¢â â garrafa; ignorar fundo.\nC: <arquivo ou pendente> ê¢â â cafêÂ© e luz; ignorar pessoas e produtos.\nConferir: rosto, roupa, tampa e cor.\nEstado: plano ou execuêÂ§êÂ£o.",
-    "pronto": "cada referêÂªncia tem um papel e um limite",
+    "molde": "A: <arquivo ou pendente> → pessoa fictícia; ignorar cenário.\nB: <arquivo ou pendente> → garrafa; ignorar fundo.\nC: <arquivo ou pendente> → café e luz; ignorar pessoas e produtos.\nConferir: rosto, roupa, tampa e cor.\nEstado: plano ou execução.",
+    "pronto": "cada referência tem um papel e um limite",
     "confira": "Adapte A, B e C aos nomes que a sua interface mostrar.",
-    "calma": "Sua conta aceita sêÂ³ uma referêÂªncia? Trabalhe com o produto primeiro. Descreva o ambiente em texto e registre a limitaêÂ§êÂ£o.",
-    "q": "A foto do cafêÂ© trocou a roupa da personagem. Qual limite faltou?",
+    "calma": "Sua conta aceita só uma referência? Trabalhe com o produto primeiro. Descreva o ambiente em texto e registre a limitação.",
+    "q": "A foto do café trocou a roupa da personagem. Qual limite faltou?",
     "opcoes": [
-      "C orienta sêÂ³ ambiente e luz",
-      "Copiar tudo da foto do cafêÂ©",
-      "Adicionar mais referêÂªncias sem funêÂ§êÂ£o"
+      "C orienta só ambiente e luz",
+      "Copiar tudo da foto do café",
+      "Adicionar mais referências sem função"
     ],
     "correta": 0,
-    "observacao": "As referêÂªncias separadas mostram pessoa, produto e lugar. A composiêÂ§êÂ£o final precisa respeitar essas responsabilidades.",
-    "tarefa": "Combine referêÂªncias sem misturar identidades",
+    "observacao": "As referências separadas mostram pessoa, produto e lugar. A composição final precisa respeitar essas responsabilidades.",
+    "tarefa": "Combine referências sem misturar identidades",
     "resumo": [
       "A: personagem; rosto, cabelo e roupa",
       "B: produto; forma, cor e tampa",
       "Adapte A, B e C aos nomes que a sua interface mostrar."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. A define a personagem fictêÂ­cia; B define a garrafa; C orienta sêÂ³ o cafêÂ©. NêÂ£o copiar outro produto ou outra roupa do ambiente.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: C: ambiente; cafêÂ© e luz",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. A define a personagem fictícia; B define a garrafa; C orienta só o café. Não copiar outro produto ou outra roupa do ambiente.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: C: ambiente; café e luz",
     "cartoes": [
       [
-        "A foto do cafêÂ© trocou a roupa da personagem. Qual limite faltou?",
-        "C orienta sêÂ³ ambiente e luz"
+        "A foto do café trocou a roupa da personagem. Qual limite faltou?",
+        "C orienta só ambiente e luz"
       ],
       [
-        "Uma referêÂªncia de cafêÂ© deve decidir o rosto da personagem?",
-        "NêÂ£o. O rosto vem da referêÂªncia de pessoa."
+        "Uma referência de café deve decidir o rosto da personagem?",
+        "Não. O rosto vem da referência de pessoa."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "cada referêÂªncia tem um papel e um limite"
+        "Que evidência mostraria que você terminou esta prática?",
+        "cada referência tem um papel e um limite"
       ]
     ]
   },
   {
-    "titulo": "Adapte o formato preservando a peêÂ§a",
+    "titulo": "Adapte o formato preservando a peça",
     "entrega": "planejar um formato vertical sem deformar o produto",
-    "dor": "Esticar uma imagem altera proporêÂ§êÂµes. Adaptar exige decidir o que recortar, mover ou expandir.",
-    "antes": "Esticar o quadrado atêÂ© a garrafa ficar alta e estreita.",
-    "depois": "Manter a proporêÂ§êÂ£o do produto e acrescentar fundo. Reorganizar têÂ­tulo e espaêÂ§o livre no formato vertical.",
+    "dor": "Esticar uma imagem altera proporções. Adaptar exige decidir o que recortar, mover ou expandir.",
+    "antes": "Esticar o quadrado até a garrafa ficar alta e estreita.",
+    "depois": "Manter a proporção do produto e acrescentar fundo. Reorganizar título e espaço livre no formato vertical.",
     "campos": [
-      "Preservar: proporêÂ§êÂ£o e identidade da garrafa",
-      "Mudar: êÂ¡rea de fundo e lugar do texto",
+      "Preservar: proporção e identidade da garrafa",
+      "Mudar: área de fundo e lugar do texto",
       "Guardar: base limpa e arquivo com texto separado"
     ],
     "passos": [
-      "Desenhe um quadrado e um retêÂ¢ngulo vertical no papel. Coloque a mesma forma de garrafa em ambos.",
-      "Marque onde entra o têÂ­tulo e qual fundo precisa crescer. NêÂ£o estique a forma do produto.",
-      "Liste os arquivos que serêÂ£o guardados: base sem texto, composiêÂ§êÂ£o editêÂ¡vel e cêÂ³pia final. Se nêÂ£o tem editor, registre o plano."
+      "Desenhe um quadrado e um retângulo vertical no papel. Coloque a mesma forma de garrafa em ambos.",
+      "Marque onde entra o título e qual fundo precisa crescer. Não estique a forma do produto.",
+      "Liste os arquivos que serão guardados: base sem texto, composição editável e cópia final. Se não tem editor, registre o plano."
     ],
-    "molde": "Formato inicial: quadrado. Destino: vertical.\nProduto: manter forma e proporêÂ§êÂ£o.\nFundo: ampliar acima e abaixo se necessêÂ¡rio.\nTexto: reorganizar numa camada separada.\nGuardar: base, editêÂ¡vel e final.\nConferir: contorno, espaêÂ§o e leitura.",
-    "pronto": "o plano vertical preserva o produto e prevêÂª os arquivos",
-    "confira": "Redimensionar o arquivo nêÂ£o reorganiza a composiêÂ§êÂ£o por vocêÂª.",
-    "calma": "Sem editor agora, compare os dois desenhos. A prêÂ¡tica pede o plano de adaptaêÂ§êÂ£o, nêÂ£o uma exportaêÂ§êÂ£o fictêÂ­cia.",
-    "q": "A garrafa ficou estreita na versêÂ£o vertical. O que aconteceu?",
+    "molde": "Formato inicial: quadrado. Destino: vertical.\nProduto: manter forma e proporção.\nFundo: ampliar acima e abaixo se necessário.\nTexto: reorganizar numa camada separada.\nGuardar: base, editável e final.\nConferir: contorno, espaço e leitura.",
+    "pronto": "o plano vertical preserva o produto e prevê os arquivos",
+    "confira": "Redimensionar o arquivo não reorganiza a composição por você.",
+    "calma": "Sem editor agora, compare os dois desenhos. A prática pede o plano de adaptação, não uma exportação fictícia.",
+    "q": "A garrafa ficou estreita na versão vertical. O que aconteceu?",
     "opcoes": [
       "O produto foi deformado",
-      "SêÂ³ o nome do arquivo mudou",
+      "Só o nome do arquivo mudou",
       "A identidade ficou automaticamente melhor"
     ],
     "correta": 0,
-    "observacao": "As duas molduras mudam de formato. A garrafa mantêÂ©m suas proporêÂ§êÂµes; o espaêÂ§o ao redor êÂ© reorganizado.",
-    "tarefa": "Adapte o formato preservando a peêÂ§a",
+    "observacao": "As duas molduras mudam de formato. A garrafa mantém suas proporções; o espaço ao redor é reorganizado.",
+    "tarefa": "Adapte o formato preservando a peça",
     "resumo": [
-      "Preservar: proporêÂ§êÂ£o e identidade da garrafa",
-      "Mudar: êÂ¡rea de fundo e lugar do texto",
-      "Redimensionar o arquivo nêÂ£o reorganiza a composiêÂ§êÂ£o por vocêÂª."
+      "Preservar: proporção e identidade da garrafa",
+      "Mudar: área de fundo e lugar do texto",
+      "Redimensionar o arquivo não reorganiza a composição por você."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Manter a proporêÂ§êÂ£o do produto e acrescentar fundo. Reorganizar têÂ­tulo e espaêÂ§o livre no formato vertical.",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Manter a proporção do produto e acrescentar fundo. Reorganizar título e espaço livre no formato vertical.",
     "ex2": "Renato, comerciante, confere a encomenda pelo registro: Guardar: base limpa e arquivo com texto separado",
     "cartoes": [
       [
-        "A garrafa ficou estreita na versêÂ£o vertical. O que aconteceu?",
+        "A garrafa ficou estreita na versão vertical. O que aconteceu?",
         "O produto foi deformado"
       ],
       [
         "Como mudar um quadrado para vertical sem deformar o produto?",
-        "Reorganizar o espaêÂ§o e o fundo preservando as proporêÂ§êÂµes."
+        "Reorganizar o espaço e o fundo preservando as proporções."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "o plano vertical preserva o produto e prevêÂª os arquivos"
+        "Que evidência mostraria que você terminou esta prática?",
+        "o plano vertical preserva o produto e prevê os arquivos"
       ]
     ]
   },
   {
-    "titulo": "FaêÂ§a o inventêÂ¡rio da campanha",
-    "entrega": "identificar peêÂ§as prontas, revisêÂµes e entregas faltantes",
-    "dor": "Sem uma lista, arquivos repetidos parecem progresso. InventêÂ¡rio separa entrega real de planejamento.",
-    "antes": "Contar a mesma foto com trêÂªs nomes como trêÂªs vistas diferentes.",
-    "depois": "Conferir funêÂ§êÂ£o e identidade: trêÂªs vistas do produto, trêÂªs cenas com pessoa, cartaz, infogrêÂ¡fico e planejamento de seis quadros.",
+    "titulo": "Faça o inventário da campanha",
+    "entrega": "identificar peças prontas, revisões e entregas faltantes",
+    "dor": "Sem uma lista, arquivos repetidos parecem progresso. Inventário separa entrega real de planejamento.",
+    "antes": "Contar a mesma foto com três nomes como três vistas diferentes.",
+    "depois": "Conferir função e identidade: três vistas do produto, três cenas com pessoa, cartaz, infográfico e planejamento de seis quadros.",
     "campos": [
-      "Produto: trêÂªs vistas diferentes",
-      "Personagem: trêÂªs cenas distintas com a mesma identidade",
-      "ComposiêÂ§êÂ£o: cartaz, infogrêÂ¡fico e sequêÂªncia de seis quadros"
+      "Produto: três vistas diferentes",
+      "Personagem: três cenas distintas com a mesma identidade",
+      "Composição: cartaz, infográfico e sequência de seis quadros"
     ],
     "passos": [
-      "Nas Notas, crie nove linhas: produto 1ê¢â¬â3, pessoa 1ê¢â¬â3, cartaz, infogrêÂ¡fico e sequêÂªncia.",
-      "Associe cada linha a um arquivo real. Sem produêÂ§êÂ£o, marque pendente; desenho de sequêÂªncia pode ser planejamento identificado.",
-      "Escolha uma peêÂ§a que exige correêÂ§êÂ£o de identidade ou uma peêÂ§a faltante. Registre a prêÂ³xima aêÂ§êÂ£o concreta."
+      "Nas Notas, crie nove linhas: produto 1–3, pessoa 1–3, cartaz, infográfico e sequência.",
+      "Associe cada linha a um arquivo real. Sem produção, marque pendente; desenho de sequência pode ser planejamento identificado.",
+      "Escolha uma peça que exige correção de identidade ou uma peça faltante. Registre a próxima ação concreta."
     ],
-    "molde": "Entrega | arquivo | estado\nProduto 1, 2, 3: <arquivos ou pendentes>.\nPessoa 1, 2, 3: <arquivos ou pendentes>.\nCartaz: <arquivo/pendente>.\nInfogrêÂ¡fico: <arquivo/pendente>.\nSequêÂªncia: <planejamento de seis quadros/pendente>.\nPrêÂ³xima aêÂ§êÂ£o: <uma tarefa>.",
-    "pronto": "nove entregas têÂªm arquivo ou pendêÂªncia e hêÂ¡ uma prêÂ³xima aêÂ§êÂ£o",
+    "molde": "Entrega | arquivo | estado\nProduto 1, 2, 3: <arquivos ou pendentes>.\nPessoa 1, 2, 3: <arquivos ou pendentes>.\nCartaz: <arquivo/pendente>.\nInfográfico: <arquivo/pendente>.\nSequência: <planejamento de seis quadros/pendente>.\nPróxima ação: <uma tarefa>.",
+    "pronto": "nove entregas têm arquivo ou pendência e há uma próxima ação",
     "confira": "Planejamento e arquivo final devem ter estados diferentes.",
-    "calma": "NêÂ£o produziu tudo? O inventêÂ¡rio serve justamente para mostrar o que falta. NêÂ£o marque a campanha como entregue.",
-    "q": "Duas cêÂ³pias iguais receberam nomes diferentes. Quantas peêÂ§as distintas hêÂ¡?",
+    "calma": "Não produziu tudo? O inventário serve justamente para mostrar o que falta. Não marque a campanha como entregue.",
+    "q": "Duas cópias iguais receberam nomes diferentes. Quantas peças distintas há?",
     "opcoes": [
-      "Uma peêÂ§a",
-      "Duas peêÂ§as completas diferentes",
-      "TrêÂªs entregas independentes"
+      "Uma peça",
+      "Duas peças completas diferentes",
+      "Três entregas independentes"
     ],
     "correta": 0,
-    "observacao": "As peêÂ§as sêÂ£o agrupadas pela funêÂ§êÂ£o. Cada linha do inventêÂ¡rio precisa de arquivo ou pendêÂªncia identificada.",
-    "tarefa": "FaêÂ§a o inventêÂ¡rio da campanha",
+    "observacao": "As peças são agrupadas pela função. Cada linha do inventário precisa de arquivo ou pendência identificada.",
+    "tarefa": "Faça o inventário da campanha",
     "resumo": [
-      "Produto: trêÂªs vistas diferentes",
-      "Personagem: trêÂªs cenas distintas com a mesma identidade",
+      "Produto: três vistas diferentes",
+      "Personagem: três cenas distintas com a mesma identidade",
       "Planejamento e arquivo final devem ter estados diferentes."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Conferir funêÂ§êÂ£o e identidade: trêÂªs produtos, trêÂªs cenas com pessoa, cartaz, infogrêÂ¡fico e planejamento de seis quadros.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: ComposiêÂ§êÂ£o: cartaz, infogrêÂ¡fico e sequêÂªncia de seis quadros",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Conferir função e identidade: três produtos, três cenas com pessoa, cartaz, infográfico e planejamento de seis quadros.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Composição: cartaz, infográfico e sequência de seis quadros",
     "cartoes": [
       [
-        "Duas cêÂ³pias iguais receberam nomes diferentes. Quantas peêÂ§as distintas hêÂ¡?",
-        "Uma peêÂ§a"
+        "Duas cópias iguais receberam nomes diferentes. Quantas peças distintas há?",
+        "Uma peça"
       ],
       [
-        "Arquivos duplicados contam como novas peêÂ§as de campanha?",
-        "NêÂ£o. Conte entregas por funêÂ§êÂ£o e registre pendêÂªncias."
+        "Arquivos duplicados contam como novas peças de campanha?",
+        "Não. Conte entregas por função e registre pendências."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "nove entregas têÂªm arquivo ou pendêÂªncia e hêÂ¡ uma prêÂ³xima aêÂ§êÂ£o"
+        "Que evidência mostraria que você terminou esta prática?",
+        "nove entregas têm arquivo ou pendência e há uma próxima ação"
       ]
     ]
   },
   {
-    "titulo": "Revise o texto e registre uma correêÂ§êÂ£o",
-    "entrega": "corrigir uma informaêÂ§êÂ£o e explicar a revisêÂ£o",
-    "dor": "RevisêÂ£o visual pode deixar passar uma promessa inventada. Texto merece uma conferêÂªncia separada.",
-    "antes": "Brisa conserva sua bebida por 24 horas: dado nêÂ£o fornecido.",
-    "depois": "Trocar por Brisa, uma pausa cotidiana. Registrar que a revisêÂ£o removeu uma promessa sem fonte.",
+    "titulo": "Revise o texto e registre uma correção",
+    "entrega": "corrigir uma informação e explicar a revisão",
+    "dor": "Revisão visual pode deixar passar uma promessa inventada. Texto merece uma conferência separada.",
+    "antes": "Brisa conserva sua bebida por 24 horas: dado não fornecido.",
+    "depois": "Trocar por Brisa, uma pausa cotidiana. Registrar que a revisão removeu uma promessa sem fonte.",
     "campos": [
       "Original de treino: conserva por 24 horas",
-      "Dado disponêÂ­vel: nenhuma medida de isolamento",
-      "RevisêÂ£o: uma pausa cotidiana"
+      "Dado disponível: nenhuma medida de isolamento",
+      "Revisão: uma pausa cotidiana"
     ],
     "passos": [
       "Copie nas Notas a frase de treino: Brisa conserva sua bebida por 24 horas.",
-      "Risque a promessa nêÂ£o fornecida e escreva Brisa, uma pausa cotidiana. Confira grafia e pontuaêÂ§êÂ£o.",
-      "Guarde as duas frases como antes e depois. Explique em uma linha que removeu um dado sem fonte; nêÂ£o invente resultado comercial."
+      "Risque a promessa não fornecida e escreva Brisa, uma pausa cotidiana. Confira grafia e pontuação.",
+      "Guarde as duas frases como antes e depois. Explique em uma linha que removeu um dado sem fonte; não invente resultado comercial."
     ],
-    "molde": "Antes: Brisa conserva sua bebida por 24 horas.\nFonte desse dado: nêÂ£o fornecida.\nDepois: Brisa, uma pausa cotidiana.\nMotivo: remover promessa nêÂ£o comprovada no exercêÂ­cio.\nResultado observado: texto sem alegaêÂ§êÂ£o de desempenho.",
-    "pronto": "uma frase foi realmente corrigida e a razêÂ£o estêÂ¡ registrada",
-    "confira": "O antes e depois mostra uma decisêÂ£o, nêÂ£o uma conversêÂ£o de vendas.",
-    "calma": "VocêÂª pode realizar toda a revisêÂ£o no papel. NêÂ£o precisa gerar nova imagem para corrigir a frase.",
-    "q": "Qual evidêÂªncia sustenta a mudanêÂ§a do exercêÂ­cio?",
+    "molde": "Antes: Brisa conserva sua bebida por 24 horas.\nFonte desse dado: não fornecida.\nDepois: Brisa, uma pausa cotidiana.\nMotivo: remover promessa não comprovada no exercício.\nResultado observado: texto sem alegação de desempenho.",
+    "pronto": "uma frase foi realmente corrigida e a razão está registrada",
+    "confira": "O antes e depois mostra uma decisão, não uma conversão de vendas.",
+    "calma": "Você pode realizar toda a revisão no papel. Não precisa gerar nova imagem para corrigir a frase.",
+    "q": "Qual evidência sustenta a mudança do exercício?",
     "opcoes": [
-      "A promessa nêÂ£o tinha fonte",
+      "A promessa não tinha fonte",
       "A campanha vendeu o dobro",
       "O cliente aprovou sem ter sido consultado"
     ],
     "correta": 0,
-    "observacao": "A faixa de texto êÂ© tratada separadamente. Revisar informaêÂ§êÂ£o nêÂ£o precisa alterar a fotografia inteira.",
-    "tarefa": "Revise o texto e registre uma correêÂ§êÂ£o",
+    "observacao": "A faixa de texto é tratada separadamente. Revisar informação não precisa alterar a fotografia inteira.",
+    "tarefa": "Revise o texto e registre uma correção",
     "resumo": [
       "Original de treino: conserva por 24 horas",
-      "Dado disponêÂ­vel: nenhuma medida de isolamento",
-      "O antes e depois mostra uma decisêÂ£o, nêÂ£o uma conversêÂ£o de vendas."
+      "Dado disponível: nenhuma medida de isolamento",
+      "O antes e depois mostra uma decisão, não uma conversão de vendas."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Trocar por Brisa, uma pausa cotidiana. Registrar que a revisêÂ£o removeu uma promessa sem fonte.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: RevisêÂ£o: uma pausa cotidiana",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Trocar por Brisa, uma pausa cotidiana. Registrar que a revisão removeu uma promessa sem fonte.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Revisão: uma pausa cotidiana",
     "cartoes": [
       [
-        "Qual evidêÂªncia sustenta a mudanêÂ§a do exercêÂ­cio?",
-        "A promessa nêÂ£o tinha fonte"
+        "Qual evidência sustenta a mudança do exercício?",
+        "A promessa não tinha fonte"
       ],
       [
-        "Como apresentar uma revisêÂ£o sem inventar resultado comercial?",
-        "Mostrar a alteraêÂ§êÂ£o e a evidêÂªncia, sem alegar vendas ou aprovaêÂ§êÂ£o inexistentes."
+        "Como apresentar uma revisão sem inventar resultado comercial?",
+        "Mostrar a alteração e a evidência, sem alegar vendas ou aprovação inexistentes."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "uma frase foi realmente corrigida e a razêÂ£o estêÂ¡ registrada"
+        "Que evidência mostraria que você terminou esta prática?",
+        "uma frase foi realmente corrigida e a razão está registrada"
       ]
     ]
   },
   {
-    "titulo": "Organize a entrega e escolha o prêÂ³ximo treino",
-    "entrega": "criar uma estrutura de arquivos com pendêÂªncias honestas",
-    "dor": "Uma pasta cheia de testes nêÂ£o explica a campanha. Nomes claros permitem abrir, revisar e continuar o trabalho.",
-    "antes": "Entregar testes, referêÂªncias e finais misturados sem indicaêÂ§êÂ£o.",
-    "depois": "Separar finais, referêÂªncias e fontes. Incluir um registro com modelo usado, mudanêÂ§as e peêÂ§as ainda pendentes.",
+    "titulo": "Organize a entrega e escolha o próximo treino",
+    "entrega": "criar uma estrutura de arquivos com pendências honestas",
+    "dor": "Uma pasta cheia de testes não explica a campanha. Nomes claros permitem abrir, revisar e continuar o trabalho.",
+    "antes": "Entregar testes, referências e finais misturados sem indicação.",
+    "depois": "Separar finais, referências e fontes. Incluir um registro com modelo usado, mudanças e peças ainda pendentes.",
     "campos": [
-      "Finais: somente peêÂ§as aprovadas",
-      "ReferêÂªncias e fontes: bases e composiêÂ§êÂ£o editêÂ¡vel",
-      "Registro: decisêÂµes, modelo e pendêÂªncias"
+      "Finais: somente peças aprovadas",
+      "Referências e fontes: bases e composição editável",
+      "Registro: decisões, modelo e pendências"
     ],
     "passos": [
       "No celular, abra Arquivos e procure Nova pasta. No computador, use Nova pasta. Crie Brisa e, dentro, finais, referencias e fontes.",
-      "Guarde em finais somente arquivos aprovados. Se nêÂ£o houver, deixe vazia. Nas Notas, liste o conteêÂºdo e as pendêÂªncias para salvar como registro.",
-      "Abra uma imagem final, se existir, e confira suas dimensêÂµes em InformaêÂ§êÂµes. Escolha a prêÂ³xima tarefa real para concluir a campanha ou testar outro produto."
+      "Guarde em finais somente arquivos aprovados. Se não houver, deixe vazia. Nas Notas, liste o conteúdo e as pendências para salvar como registro.",
+      "Abra uma imagem final, se existir, e confira suas dimensões em Informações. Escolha a próxima tarefa real para concluir a campanha ou testar outro produto."
     ],
-    "molde": "Projeto: Brisa, exercêÂ­cio autoral.\nModelo usado: <nome observado ou ainda nêÂ£o usado>.\nFinais: <arquivos ou nenhum ainda>.\nReferêÂªncias: <origem autorizada>.\nFontes editêÂ¡veis: <arquivos ou pendentes>.\nLimitaêÂ§êÂµes: <o que falta>.\nPrêÂ³ximo treino: <uma aêÂ§êÂ£o>.",
-    "pronto": "pastas ou prefixos organizam os arquivos e o registro distingue entregas de pendêÂªncias",
-    "confira": "Exportar o progresso do curso nêÂ£o inclui suas imagens externas.",
-    "calma": "NêÂ£o achou Nova pasta? Use uma pasta existente e nomes finais-, referencia- e fonte- nos arquivos. Registre essa organizaêÂ§êÂ£o.",
+    "molde": "Projeto: Brisa, exercício autoral.\nModelo usado: <nome observado ou ainda não usado>.\nFinais: <arquivos ou nenhum ainda>.\nReferências: <origem autorizada>.\nFontes editáveis: <arquivos ou pendentes>.\nLimitações: <o que falta>.\nPróximo treino: <uma ação>.",
+    "pronto": "pastas ou prefixos organizam os arquivos e o registro distingue entregas de pendências",
+    "confira": "Exportar o progresso do curso não inclui suas imagens externas.",
+    "calma": "Não achou Nova pasta? Use uma pasta existente e nomes finais-, referencia- e fonte- nos arquivos. Registre essa organização.",
     "q": "O progresso do curso foi exportado. Onde ficam as imagens da campanha?",
     "opcoes": [
-      "Nos arquivos guardados por vocêÂª",
-      "Dentro de toda cêÂ³pia de progresso",
+      "Nos arquivos guardados por você",
+      "Dentro de toda cópia de progresso",
       "Automaticamente no portal ARCKHê"
     ],
     "correta": 0,
-    "observacao": "As pastas separam entrega, referêÂªncias e registro. SêÂ³ uma peêÂ§a revisada deve entrar nos finais.",
-    "tarefa": "Organize a entrega e escolha o prêÂ³ximo treino",
+    "observacao": "As pastas separam entrega, referências e registro. Só uma peça revisada deve entrar nos finais.",
+    "tarefa": "Organize a entrega e escolha o próximo treino",
     "resumo": [
-      "Finais: somente peêÂ§as aprovadas",
-      "ReferêÂªncias e fontes: bases e composiêÂ§êÂ£o editêÂ¡vel",
-      "Exportar o progresso do curso nêÂ£o inclui suas imagens externas."
+      "Finais: somente peças aprovadas",
+      "Referências e fontes: bases e composição editável",
+      "Exportar o progresso do curso não inclui suas imagens externas."
     ],
-    "ex1": "Lia, designer, usa a decisêÂ£o do exemplo no cartaz de uma pequena loja. Separar finais, referêÂªncias e fontes. Incluir um registro com modelo usado, mudanêÂ§as e peêÂ§as ainda pendentes.",
-    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Registro: decisêÂµes, modelo e pendêÂªncias",
+    "ex1": "Lia, designer, usa a decisão do exemplo no cartaz de uma pequena loja. Separar finais, referências e fontes. Incluir um registro com modelo usado, mudanças e peças ainda pendentes.",
+    "ex2": "Renato, comerciante, confere a encomenda pelo registro: Registro: decisões, modelo e pendências",
     "cartoes": [
       [
         "O progresso do curso foi exportado. Onde ficam as imagens da campanha?",
-        "Nos arquivos guardados por vocêÂª"
+        "Nos arquivos guardados por você"
       ],
       [
-        "Qual organizaêÂ§êÂ£o serve quando nêÂ£o hêÂ¡ botêÂ£o Nova pasta?",
-        "Usar prefixos de nomes numa pasta existente e registrar a convenêÂ§êÂ£o."
+        "Qual organização serve quando não há botão Nova pasta?",
+        "Usar prefixos de nomes numa pasta existente e registrar a convenção."
       ],
       [
-        "Que evidêÂªncia mostraria que vocêÂª terminou esta prêÂ¡tica?",
-        "pastas ou prefixos organizam os arquivos e o registro distingue entregas de pendêÂªncias"
+        "Que evidência mostraria que você terminou esta prática?",
+        "pastas ou prefixos organizam os arquivos e o registro distingue entregas de pendências"
       ]
     ]
   }

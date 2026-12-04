@@ -34,9 +34,9 @@ O formato educacional é v6.2; a versão do conteúdo é 1.1.0.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/cursos/284-nano-banana-pro-v6-2-campanha-de-marca-completa/)
-- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/aprender-inteligencia-artificial/)
-- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/cursos/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
+- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
 
 ## English / Español
 
@@ -59,7 +59,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/cursos/284-nano-banana-pro-v6-2-campanha-de-marca-completa/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-nano-banana-pro/)
 <!-- /arckhe-backlink:v1 -->
